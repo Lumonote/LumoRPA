@@ -1,0 +1,11 @@
+usage: secure-transfer-e2e.py [-h] [--test-binary TEST_BINARY]
+
+Run real local SFTP/explicit-FTPS acceptance without touching SSH config.
+Requires system sshd/ssh-keygen, OpenSSH sftp, openssl and Cargo. Uses
+temporary keys/config/data and loopback high ports only. No root or persistent
+daemon.
+
+options:
+  -h, --help            show this help message and exit
+  --test-binary TEST_BINARY
+                        Run an already built secure_transfer test binary

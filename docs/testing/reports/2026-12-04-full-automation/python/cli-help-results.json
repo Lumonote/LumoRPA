@@ -1,0 +1,56 @@
+[
+  {
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "-B",
+      "scripts/desktop-e2e.py",
+      "--help"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "-B",
+      "scripts/linux-recorder-e2e.py",
+      "--help"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "-B",
+      "scripts/ocr-acceptance.py",
+      "--help"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "-B",
+      "scripts/publish-release.py",
+      "--help"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "-B",
+      "scripts/release-manifest.py",
+      "--help"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "-B",
+      "scripts/secure-transfer-e2e.py",
+      "--help"
+    ],
+    "exitCode": 0
+  }
+]

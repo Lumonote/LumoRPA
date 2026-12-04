@@ -1,0 +1,11 @@
+scripts/build-desktop.sh: exit 0
+
+scripts/check-runner-labels.sh: exit 0
+
+scripts/macos-release-signing.sh: exit 0
+
+scripts/package-ci-release.sh: exit 0
+
+scripts/package-cli.sh: exit 0
+
+scripts/package-release.sh: exit 0

@@ -1,0 +1,19 @@
+{
+  "name": "workspace-tests",
+  "command": [
+    "env",
+    "CARGO_INCREMENTAL=0",
+    "CARGO_PROFILE_DEV_DEBUG=0",
+    "cargo",
+    "test",
+    "--workspace",
+    "--all-targets",
+    "--locked",
+    "--offline",
+    "--no-fail-fast"
+  ],
+  "started_utc": "2026-12-04T10:25:03.012520+00:00",
+  "duration_s": 203.982,
+  "exit_code": 101,
+  "log": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/docs/testing/reports/2026-12-04-full-automation/rust/workspace-tests.log"
+}

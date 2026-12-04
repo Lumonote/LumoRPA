@@ -1,0 +1,14 @@
+{
+  "name": "fmt",
+  "command": [
+    "cargo",
+    "fmt",
+    "--all",
+    "--",
+    "--check"
+  ],
+  "started_utc": "2026-12-04T10:25:03.016730+00:00",
+  "duration_s": 1.027,
+  "exit_code": 0,
+  "log": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/docs/testing/reports/2026-12-04-full-automation/rust/fmt.log"
+}

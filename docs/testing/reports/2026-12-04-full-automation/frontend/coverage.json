@@ -1,0 +1,10 @@
+{
+  "name": "coverage",
+  "command": [
+    "node",
+    "--test",
+    "--experimental-test-coverage"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 6.362
+}

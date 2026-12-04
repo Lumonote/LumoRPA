@@ -184,6 +184,27 @@ export const state = {
   ],
 };
 
+// Every editor mutation (including undo, recovery and flow switching) changes
+// these fields directly. Notify source-dependent UI without rerendering it.
+const editorSourceListeners = new Set();
+export function subscribeEditorSource(listener) {
+  editorSourceListeners.add(listener);
+  return () => editorSourceListeners.delete(listener);
+}
+for (const field of ["source", "flowPath"]) {
+  let value = state[field];
+  Object.defineProperty(state, field, {
+    enumerable: true,
+    configurable: true,
+    get: () => value,
+    set(next) {
+      if (Object.is(value, next)) return;
+      value = next;
+      for (const listener of editorSourceListeners) listener();
+    },
+  });
+}
+
 // Graph view pan + zoom transform.
 export const graph = {
   scale: 1,

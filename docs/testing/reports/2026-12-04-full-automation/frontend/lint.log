@@ -1,0 +1,5 @@
+$ npm run lint
+
+> lumorpa-desktop-frontend@0.1.0 lint
+> eslint .
+

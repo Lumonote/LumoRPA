@@ -1,0 +1,1492 @@
+{
+  "description": "Static local file references in HTML, JS module imports and CSS URLs/imports; does not validate dynamic asset construction or browser rendering.",
+  "references": 297,
+  "missing": [],
+  "entries": [
+    {
+      "source": "src/index.html",
+      "reference": "./styles.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./styles/capability-hub.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./styles/mission-control.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./styles/acquisition.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./styles/improvements.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./styles/voice-settings.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./styles/security-center.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./styles/graph-studio.css",
+      "exists": true
+    },
+    {
+      "source": "src/index.html",
+      "reference": "./js/main.js",
+      "exists": true
+    },
+    {
+      "source": "src/capsule.html",
+      "reference": "./styles/voice-capsule.css",
+      "exists": true
+    },
+    {
+      "source": "src/capsule.html",
+      "reference": "./js/voice-capsule.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./editor/render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./flows.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./runs.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./views.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./elements.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./editor/history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/recorder.js",
+      "reference": "./vendor/js-yaml.mjs",
+      "exists": true
+    },
+    {
+      "source": "src/js/elements.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/elements.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/elements.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/job-manager.js",
+      "reference": "./job-scheduler.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/job-manager.js",
+      "reference": "./agent-events.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/job-manager.js",
+      "reference": "./agent-confirmation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/features.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/features.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/features.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/actions.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/actions.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/actions.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/actions.js",
+      "reference": "./constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/magic-prompt.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/magic-prompt.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/magic-prompt.js",
+      "reference": "./flows.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/magic-prompt.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/magic-prompt.js",
+      "reference": "./providers.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/mission-control.js",
+      "reference": "./agent-events.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/mission-control.js",
+      "reference": "./agent-confirmation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/mission-control.js",
+      "reference": "./agent-feedback.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/mission-control.js",
+      "reference": "./invocation-usage.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/mission-control.js",
+      "reference": "./app-events.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/theme.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/theme.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/theme.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/theme.js",
+      "reference": "./constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./diff.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./editor/render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./editor/inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flow-history.js",
+      "reference": "./editor/history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./result-preview.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./run-instances.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./editor/graph-model.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./editor/render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./editor/history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./views.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./flows.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./app-events.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./editor/graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/runs.js",
+      "reference": "./editor/graph-run-state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./theme.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./views.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./flows.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./actions.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./elements.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./editor/mutations.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./editor/history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./editor/steps.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./editor/code.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./runs.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./debug.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./human-prompt.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./providers.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./recorder.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./settings.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./features.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./editor/graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./magic-prompt.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./flow-history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./capability-hub.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./acquisition.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./job-scheduler.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./i18n.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./mission-control.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./voice-launcher.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./app-events.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./editor-drafts.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/main.js",
+      "reference": "./flows.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/voice-launcher.js",
+      "reference": "./voice-shortcut.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/voice-launcher.js",
+      "reference": "./i18n.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/voice-settings.js",
+      "reference": "./shortcut-center.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/voice-settings.js",
+      "reference": "./voice-shortcut.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/dom.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./editor/steps.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./editor/graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./editor/tree.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./editor/code.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./capabilities.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./runs.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./providers.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./features.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./settings.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/views.js",
+      "reference": "./recorder.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/voice-capsule.js",
+      "reference": "./voice-shortcut.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/human-prompt.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/human-prompt.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/human-prompt.js",
+      "reference": "./prompt-utils.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capabilities.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capabilities.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capabilities.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capabilities.js",
+      "reference": "./constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capabilities.js",
+      "reference": "./yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capabilities.js",
+      "reference": "./editor/render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capabilities.js",
+      "reference": "./editor/history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/yaml.js",
+      "reference": "./vendor/js-yaml.mjs",
+      "exists": true
+    },
+    {
+      "source": "src/js/providers.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/providers.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/providers.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./editor/render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./editor/inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./editor/graph-layout-store.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./editor/history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/flows.js",
+      "reference": "./editor-drafts.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/app-events.js",
+      "reference": "./agent-events.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/settings.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/settings.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/settings.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/settings.js",
+      "reference": "./bind-once.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/settings.js",
+      "reference": "./i18n.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/settings.js",
+      "reference": "./voice-settings.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/settings.js",
+      "reference": "./update-center.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capability-hub.js",
+      "reference": "./improvements.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capability-hub.js",
+      "reference": "./mcp-manager.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capability-hub.js",
+      "reference": "./security-center.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capability-hub.js",
+      "reference": "./job-manager.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capability-hub.js",
+      "reference": "./agent-confirmation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/capability-hub.js",
+      "reference": "./i18n.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/run-instances.js",
+      "reference": "./editor/graph-run-state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/debug.js",
+      "reference": "./dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/debug.js",
+      "reference": "./api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/debug.js",
+      "reference": "./state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/debug.js",
+      "reference": "./runs.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/debug.js",
+      "reference": "./views.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-layout-store.js",
+      "reference": "../api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-layout-store.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-layout-store.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-layout-store.js",
+      "reference": "./graph-presentation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-model.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-markup.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-viewport.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-interactions.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./schema.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-run-state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-presentation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-layout-store.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-navigation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph.js",
+      "reference": "./graph-markup.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/mutations.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/mutations.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/mutations.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/mutations.js",
+      "reference": "./render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/mutations.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/mutations.js",
+      "reference": "./history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/mutations.js",
+      "reference": "./graph-editing.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/step-identity.js",
+      "reference": "./graph-model.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/step-identity.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-editing.js",
+      "reference": "../vendor/js-yaml.mjs",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-editing.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-editing.js",
+      "reference": "./graph-model.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/code.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/code.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "./schema.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "./advanced-fields.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "../constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "./render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "./tree.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "../runs.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "../debug.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "./history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/inspector.js",
+      "reference": "./step-identity.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-run-state.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/tree.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/tree.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/tree.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/tree.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "../constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "./schema.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "./render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "./ai-drawer.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "./mutations.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "./history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/steps.js",
+      "reference": "../bind-once.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/advanced-fields.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/render.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/render.js",
+      "reference": "./steps.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/render.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/render.js",
+      "reference": "./tree.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/render.js",
+      "reference": "./code.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-palette.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-palette.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-palette.js",
+      "reference": "../constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-palette.js",
+      "reference": "./mutations.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-palette.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-palette.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-sequence.js",
+      "reference": "../vendor/js-yaml.mjs",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-sequence.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-model.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-model.js",
+      "reference": "./graph-types.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/schema.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/schema.js",
+      "reference": "../api.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/schema.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "./history-core.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "./render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/history.js",
+      "reference": "./graph-layout-store.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "./graph-connections.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "./graph-sequence.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "./graph-editing.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "./history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "./render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connect-ui.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/ai-drawer.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/ai-drawer.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/ai-drawer.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/ai-drawer.js",
+      "reference": "../constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/ai-drawer.js",
+      "reference": "./render.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/ai-drawer.js",
+      "reference": "./history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-markup.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-markup.js",
+      "reference": "../constants.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-markup.js",
+      "reference": "./node-badges.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "../views.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "./history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "./graph-presentation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-navigation.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connections.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-connections.js",
+      "reference": "./graph-types.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "../dom.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "../state.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "../yaml.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-viewport.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-presentation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-navigation.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-types.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-model.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./inspector.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./history.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-layout-store.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-palette.js",
+      "exists": true
+    },
+    {
+      "source": "src/js/editor/graph-interactions.js",
+      "reference": "./graph-connect-ui.js",
+      "exists": true
+    }
+  ]
+}

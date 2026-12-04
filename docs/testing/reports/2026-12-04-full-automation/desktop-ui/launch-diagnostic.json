@@ -1,0 +1,25 @@
+{
+  "procName": "lumorpa-desktop",
+  "bundleInfo": {
+    "CFBundleShortVersionString": "0.1.0",
+    "CFBundleVersion": "0.1.0",
+    "CFBundleIdentifier": "io.lumorpa.automationtest"
+  },
+  "exception": {
+    "codes": "0x0000000000000000, 0x0000000000000000",
+    "rawCodes": [
+      0,
+      0
+    ],
+    "type": "EXC_CRASH",
+    "signal": "SIGABRT"
+  },
+  "termination": {
+    "flags": 518,
+    "code": 0,
+    "namespace": "TCC",
+    "details": [
+      "This app has crashed because it attempted to access privacy-sensitive data without a usage description. The app's Info.plist must contain an NSMicrophoneUsageDescription key with a string value explaining to the user how the app uses this data."
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+$ npm ls --depth=0
+lumorpa-desktop-frontend@0.1.0 /Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/apps/desktop/frontend
+├── @eslint/js@9.39.4
+├── eslint@9.39.4
+└── globals@15.15.0
+

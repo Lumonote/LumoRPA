@@ -1,0 +1,9 @@
+{
+  "name": "test",
+  "command": [
+    "npm",
+    "test"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 6.438
+}

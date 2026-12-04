@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/Users/palmer/.cargo/bin/cargo-deny",
+    "--locked",
+    "--offline",
+    "--target",
+    "aarch64-apple-darwin",
+    "--color",
+    "never",
+    "check",
+    "--show-stats",
+    "bans",
+    "licenses",
+    "sources"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 1.14
+}

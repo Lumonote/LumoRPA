@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "method": "native macOS Tauri UI via cua_repl; source and database read-only checks",
+  "app_identifier": "io.lumorpa.automationtest",
+  "checkpoints": 12,
+  "passed": 12,
+  "checks": [
+    {
+      "id": "UI-01-manual-save",
+      "passed": true,
+      "observation": "保存后列表、标题、文件配置即时显示修复回归-即时改名"
+    },
+    {
+      "id": "UI-02-edit",
+      "passed": true,
+      "observation": "源码编辑后立即显示运行后源码已变更或切换流程"
+    },
+    {
+      "id": "UI-02-undo",
+      "passed": true,
+      "observation": "撤销回原始运行源码后立即显示一致"
+    },
+    {
+      "id": "UI-02-redo",
+      "passed": true,
+      "observation": "重做后再次显示已变更"
+    },
+    {
+      "id": "UI-02-save-preserves-result",
+      "passed": true,
+      "observation": "保存新源码仍显示已变更，保留原运行 ID 和 ui-success 输出"
+    },
+    {
+      "id": "UI-02-reload",
+      "passed": true,
+      "observation": "重新载入保存的新源码后仍正确标记旧运行已变更"
+    },
+    {
+      "id": "UI-02-canvas",
+      "passed": true,
+      "observation": "切换画布保留旧运行及正确已变更提示"
+    },
+    {
+      "id": "UI-01-autosave-before-run",
+      "passed": true,
+      "observation": "直接运行触发自动保存，列表、标题、配置同步修复回归-自动保存"
+    },
+    {
+      "id": "UI-02-failed-run-baseline",
+      "passed": true,
+      "observation": "control.fail 执行后来源一致且显示预期错误"
+    },
+    {
+      "id": "UI-02-restore-after-failure",
+      "passed": true,
+      "observation": "恢复 control.log 源码立即标记旧失败运行已变更"
+    },
+    {
+      "id": "UI-02-restored-save-retains-failed-evidence",
+      "passed": true,
+      "observation": "保存恢复版本保留失败结果，正确标记已变更，名称恢复"
+    },
+    {
+      "id": "UI-02-rerun-current-source",
+      "passed": true,
+      "observation": "再次运行 control.log 成功，提示恢复为一致"
+    }
+  ],
+  "flow_runs": [
+    {
+      "id": "01M90FAGNB0ESF68GW5ZFGK0NB",
+      "flow_id": "desktop-ui-acceptance",
+      "flow_version": "0.1.0",
+      "trigger_kind": "desktop",
+      "inputs": "{\"who\":\"fixture\"}",
+      "outputs": "{\"echo\":{\"result\":{\"message\":\"ui-success fixture\",\"level\":\"info\"}}}",
+      "state": "ok",
+      "worker_id": null,
+      "started_at": 1796386144947,
+      "finished_at": 1796386144951,
+      "cost_token": 0,
+      "cost_usd_micro": 0,
+      "trace_id": null
+    },
+    {
+      "id": "01M90FMHJ5ZNGAKCTKACCMGDT0",
+      "flow_id": "desktop-ui-acceptance",
+      "flow_version": "0.1.0",
+      "trigger_kind": "desktop",
+      "inputs": "{\"who\":\"fixture\"}",
+      "outputs": null,
+      "state": "failed",
+      "worker_id": null,
+      "started_at": 1796386473552,
+      "finished_at": 1796386473554,
+      "cost_token": 0,
+      "cost_usd_micro": 0,
+      "trace_id": null
+    },
+    {
+      "id": "01M90FPP6ED34AA060W0KMVQTP",
+      "flow_id": "desktop-ui-acceptance",
+      "flow_version": "0.1.0",
+      "trigger_kind": "desktop",
+      "inputs": "{\"who\":\"fixture\"}",
+      "outputs": "{\"echo\":{\"result\":{\"message\":\"ui-success fixture\",\"level\":\"info\"}}}",
+      "state": "ok",
+      "worker_id": null,
+      "started_at": 1796386543826,
+      "finished_at": 1796386543828,
+      "cost_token": 0,
+      "cost_usd_micro": 0,
+      "trace_id": null
+    }
+  ],
+  "step_runs": [
+    {
+      "flow_run_id": "01M90FAGNB0ESF68GW5ZFGK0NB",
+      "seq": 0,
+      "path": "echo",
+      "state": "ok",
+      "output_json": "{\"message\":\"ui-success fixture\",\"level\":\"info\"}",
+      "error": null
+    },
+    {
+      "flow_run_id": "01M90FMHJ5ZNGAKCTKACCMGDT0",
+      "seq": 0,
+      "path": "echo",
+      "state": "failed",
+      "output_json": null,
+      "error": "user fail: ui-fix-expected-error fixture"
+    },
+    {
+      "flow_run_id": "01M90FPP6ED34AA060W0KMVQTP",
+      "seq": 0,
+      "path": "echo",
+      "state": "ok",
+      "output_json": "{\"message\":\"ui-success fixture\",\"level\":\"info\"}",
+      "error": null
+    }
+  ],
+  "restored_flow": {
+    "path": "/Users/palmer/Library/Application Support/io.lumorpa.automationtest/flows/flow-20261204T111820.lumoflow.yaml",
+    "source": "apiVersion: lumorpa.io/v1\nkind: Flow\nmetadata:\n  id: desktop-ui-acceptance\n  name: 桌面自动化验收\nspec:\n  inputs:\n    - name: who\n      type: string\n      default: fixture\n  steps:\n    - id: echo\n      action: control.log\n      with:\n        message: \"ui-success {{ inputs.who }}\"\n",
+    "sha256": "3dd0c4a828168571fbf722f7537cd81eb04a6e07054e1a7eb5d05aad39a677c2"
+  },
+  "frontend_tests": {
+    "total": 411,
+    "passed": 411,
+    "failed": 0,
+    "added_regressions": 15
+  },
+  "eslint": "passed",
+  "desktop_build": "passed",
+  "all_workspace_rust_tests": "not rerun; previous run blocked by disk capacity"
+}

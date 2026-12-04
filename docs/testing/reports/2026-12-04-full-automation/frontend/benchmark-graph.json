@@ -1,0 +1,9 @@
+{
+  "name": "benchmark-graph",
+  "command": [
+    "node",
+    "benchmarks/graph-performance.mjs"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 0.304
+}

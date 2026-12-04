@@ -3,7 +3,7 @@
 
 import { $, $$, html, toast, setStatus } from "./dom.js";
 import { call } from "./api.js";
-import { state, graph } from "./state.js";
+import { state, graph, subscribeEditorSource } from "./state.js";
 import { previewResult } from "./result-preview.js";
 import { getRunInstanceIndex, runInstancePage, runResultIdentity } from "./run-instances.js";
 import { buildGraphModel } from "./editor/graph-model.js";
@@ -444,6 +444,7 @@ async function showStepDetail(idx, { focus = true, drawer = false } = {}) {
   const summary = state.activeRunSteps[idx];
   if (!summary) return;
   const runId = state.activeRun?.id;
+  const context = runResultIdentity(activeResultContext, runId);
   const flowPath = state.flowPath;
   const source = state.source;
   const request = stepRequest = {};
@@ -469,7 +470,7 @@ async function showStepDetail(idx, { focus = true, drawer = false } = {}) {
     : "";
   const detailHtml = `
     <div class="kv"><span>运行</span><strong>${html(runId || "—")}</strong></div>
-    <div class="hint">${activeResultContext ? activeResultContext.source === state.source && activeResultContext.flowPath === state.flowPath ? "运行源码与当前编辑器一致" : "运行后源码已变更或切换流程" : "此运行的源码未关联当前编辑器"}</div>
+    <div class="hint" data-run-source-hint>${runSourceHint(context)}</div>
     <div class="kv"><span>节点</span><strong>${html(step.path)}</strong></div>
     <div class="kv"><span>状态</span><strong style="color: ${step.state === "failed" ? "var(--bad)" : "var(--ok)"}">${html(step.state)}</strong></div>
     <div class="kv"><span>耗时</span><strong>${html(step.durationMs ?? 0)} ms</strong></div>
@@ -483,6 +484,7 @@ async function showStepDetail(idx, { focus = true, drawer = false } = {}) {
   const boxes = [$("timelineDetail"), $("graphResultDetail")].filter(Boolean);
   for (const box of boxes) {
     box.innerHTML = detailHtml;
+    renderedResultContexts.set(box, context);
     wireResultExpansion(box, step);
     renderInstancePicker(step, idx, box);
   }
@@ -697,6 +699,22 @@ let resultRequest;
 let stepRequest;
 let runsRequest;
 let activeResultContext;
+// A newer run may be loading while the previous detail remains visible.
+// Keep each rendered detail tied to its own immutable run/source identity.
+const renderedResultContexts = new WeakMap();
+function runSourceHint(context) {
+  if (!context) return "此运行的源码未关联当前编辑器";
+  return context.source === state.source && context.flowPath === state.flowPath
+    ? "运行源码与当前编辑器一致" : "运行后源码已变更或切换流程";
+}
+subscribeEditorSource(() => {
+  if (typeof document === "undefined") return;
+  for (const id of ["timelineDetail", "graphResultDetail"]) {
+    const box = $(id);
+    const hint = box?.querySelector?.("[data-run-source-hint]");
+    if (hint) hint.textContent = runSourceHint(renderedResultContexts.get(box));
+  }
+});
 let selectionModel;
 let focusingResult = false;
 

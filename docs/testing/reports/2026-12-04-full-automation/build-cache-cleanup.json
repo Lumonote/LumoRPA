@@ -1,0 +1,418 @@
+[
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/storage_smoke-ac8244ab7f4702fd",
+    "bytes": 3923504
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/ai_hooks-885acdefe669c125",
+    "bytes": 15465280
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/sherpa_native-afdcba6f00bb934a",
+    "bytes": 2833968
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/plan_contract-428d7068d7cefdc9",
+    "bytes": 1552256
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/recorder_lifecycle-62460f317b55218a",
+    "bytes": 30507920
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/template_perf-0a0f8f2d3e3eddee",
+    "bytes": 8589296
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/job_edit_schedule-021b55ec97f01f1e",
+    "bytes": 3721616
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/run_teardown-2ea318be62126617",
+    "bytes": 15327280
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/adapters-c94b3dbea8bbc181",
+    "bytes": 16504368
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/planner-6b88f8cc7cd27f10",
+    "bytes": 3935120
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/template_ctx_cache-8fddf0fce8b9b770",
+    "bytes": 8610080
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_skills-3a4da55010471663",
+    "bytes": 2729152
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/job-3756390174c67364",
+    "bytes": 3670896
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/flow_call-bd32bdea299274a4",
+    "bytes": 16069856
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/vault_resolve-3449213f71d0212c",
+    "bytes": 104537792
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_agent-78d33f92557a4496",
+    "bytes": 1077968
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_voice-be7391c6be45bfaa",
+    "bytes": 1154896
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/clipboard_ops-f4e39261b70fdca2",
+    "bytes": 95331440
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/file_ops-682beecdb07e4bab",
+    "bytes": 95577904
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/invocation_usage-359686a8d87dee61",
+    "bytes": 17981856
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/model_installer-47d2e42b376fe70e",
+    "bytes": 4297648
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/event_sink-586160ec13446d71",
+    "bytes": 5408720
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/audio-ee8b2d29967f3593",
+    "bytes": 1167168
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/notify_ops-18020572a1740346",
+    "bytes": 96774416
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_ai-f32913a9ec678e86",
+    "bytes": 5675136
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/text_ops-a67e89a51af1d43c",
+    "bytes": 95457184
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/providers_wire-2aee62862d5ad34c",
+    "bytes": 16134080
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/skill_manager-d18ccf5fc13bf088",
+    "bytes": 3368480
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/host_vm_contract-ccb401ae6c11d21d",
+    "bytes": 107528608
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/email_remote-fc2e62f47508f62c",
+    "bytes": 95424480
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/mcp_client-b0ffb71ace3bd11b",
+    "bytes": 16507456
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/table_ops-3219ecdf8f09a691",
+    "bytes": 95661200
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_core-099222a3dc221351",
+    "bytes": 5740288
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/expr_eval-2a4a865989fcb340",
+    "bytes": 6358656
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/durable_job-b5f0192b9103bee1",
+    "bytes": 8002032
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/trust-0e73eb628386531a",
+    "bytes": 1186640
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/ocr_ops-de03bc511f8c9d6f",
+    "bytes": 95611360
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/source_snapshot-cce161cdea80004b",
+    "bytes": 105832816
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/breakpoint-ce111743fad2af3e",
+    "bytes": 15572704
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/screen_agent-cc2c781d8d2c521f",
+    "bytes": 6415984
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/regex_ops-a5d6415516b7afeb",
+    "bytes": 95366976
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/excel_ops-6274802af2b9efa5",
+    "bytes": 96264320
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/capability-4619c4241e57b4a5",
+    "bytes": 2341136
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/on_error-c756c3d06c8a840a",
+    "bytes": 15419328
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/policy-068465230dc8bfa3",
+    "bytes": 2579936
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/while_break_continue-4c22095c4df76ed8",
+    "bytes": 104300496
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_doc-5ba4e7e8015be38b",
+    "bytes": 9456048
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/p1_5_resilience-6fe58c2691061946",
+    "bytes": 16149616
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/improvement-8df707d3f9217271",
+    "bytes": 1660176
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/file_wait-9491a5af2e1108cd",
+    "bytes": 95781376
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/macos_tts-e23d5dff78cc839b",
+    "bytes": 2762816
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_dsl-2aef48d8406c1520",
+    "bytes": 7970240
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/vault-735bfa68c929a412",
+    "bytes": 6459712
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/loop_engine-ad9136fa72cec94a",
+    "bytes": 8026352
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/telemetry-b8bf1211cf9f43a7",
+    "bytes": 1380416
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/sherpa_provider-ab5942ee52548c4c",
+    "bytes": 2862000
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_recorder-e45056c988d18e4a",
+    "bytes": 5566752
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/clipboard_parity-c3c32c14f8581ca5",
+    "bytes": 95367904
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/desktop-3141dadf6f1c39e2",
+    "bytes": 95543648
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/control_ops-f4f58f8609898f3f",
+    "bytes": 95443104
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/shadow_eval-9c1db43217b501bb",
+    "bytes": 2296336
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/cost_ledger-7b58b44c4a70008e",
+    "bytes": 16252912
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/hooks_wiring-4cef732f25406557",
+    "bytes": 15078240
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/retry_on-dff0e11f2f75bae7",
+    "bytes": 15300912
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/transfer-87bea20dda57a24b",
+    "bytes": 95480464
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/router-2c317f533fc22599",
+    "bytes": 3466192
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/mcp_import-3667fa8000ac8de1",
+    "bytes": 5060608
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/retention-6ccbd8eb8f838d79",
+    "bytes": 3791632
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/dict_ops-ea83a8b1ee4c24cf",
+    "bytes": 95403632
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/http_ops-aad2c74a1ed36b36",
+    "bytes": 97600064
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/security_center-a5997d01c57722f4",
+    "bytes": 1872688
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/data_ops-eab38aa8d13d9c8f",
+    "bytes": 95349696
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/control_flow-0e982363f20b3a28",
+    "bytes": 104460160
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/invocation_usage-03e29e8a0953b523",
+    "bytes": 3677456
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/dir_ops-5e23c3cd81c70afd",
+    "bytes": 95426736
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_storage-49a000c177aedb47",
+    "bytes": 3020656
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/profile-3c5229cae3038d9a",
+    "bytes": 2320880
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/docx_parse-adafad0dac34fd51",
+    "bytes": 10054336
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/pdf_parse-aa25d3f2d95d21eb",
+    "bytes": 9459840
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/schema_reject-2c40a3ff674ebc15",
+    "bytes": 15300272
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/cloud_stt-c78d614b4ba73650",
+    "bytes": 3103184
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/catalog-f9f78c7dcb6269fd",
+    "bytes": 2105872
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/state_machine-b096999d833964be",
+    "bytes": 1085888
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/progress_events-3c889b151ae917f8",
+    "bytes": 15497776
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/system_process-6cbf79c3a724c61b",
+    "bytes": 95366208
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/resume-ce9416763146514a",
+    "bytes": 15545040
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/mcp_oauth-afba5c4f0fdd0a97",
+    "bytes": 3564384
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/cpal_capture-e9807a4fc06c6589",
+    "bytes": 3024064
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/proposal_apply-3796c61177ad61fa",
+    "bytes": 1958528
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/email-57d6b1073239596c",
+    "bytes": 95441456
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/trace_miner-399203063820ce6d",
+    "bytes": 2088528
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/adapter_lifecycle-a16903e5c102cc5f",
+    "bytes": 16755440
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/lumo_actions-e9cb62740492ccd4",
+    "bytes": 95088272
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/mcp_registry-ad89f31661cbdc9a",
+    "bytes": 1762944
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/migrations-5f20384349c9ec98",
+    "bytes": 3948960
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/dsl_smoke-89bba05af532fe8b",
+    "bytes": 7646304
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/acquisition-d44cf2322bf15561",
+    "bytes": 5374080
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/system_ops-3c0e54f7a551e357",
+    "bytes": 95368560
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/stt_router-1c615577661e47c7",
+    "bytes": 2811712
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/agent_store-1357605d2381a658",
+    "bytes": 3910240
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/local_ocr-bdf36438b75172e4",
+    "bytes": 95466864
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/job_store-d931602d17f8d678",
+    "bytes": 4204528
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/router_smoke-8f6670b53de77af1",
+    "bytes": 16011808
+  },
+  {
+    "path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/debug/deps/evaluation-eae513963f748e7d",
+    "bytes": 1823648
+  }
+]

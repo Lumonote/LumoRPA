@@ -1,0 +1,290 @@
+{
+  "description": "Pure Node/V8 logic benchmark. No Rust/SQLite, IPC, DOM or WebView measurement. One warmup and five samples; medians reported.",
+  "environment": {
+    "node": "v22.22.2",
+    "arch": "arm64",
+    "platform": "darwin",
+    "gcExposed": true
+  },
+  "fixture": "Three child nodes under batch control.for_each; 0.1% failed rows; StepRunDto fields including timestamps; deferred outputJson/varsJson are null. Heap fixture is deserialized JSON. Progress paths share summary string references, so released-chain size is a conservative synthetic estimate.",
+  "results": [
+    {
+      "records": 10000,
+      "canonicalNodes": 3,
+      "jsonBytes": 3227205,
+      "jsonMiB": 3.078,
+      "bytesPerRecord": 322.721,
+      "serialization": {
+        "medianMs": 7.099,
+        "samplesMs": [
+          7.379,
+          21.866,
+          5.189,
+          7.099,
+          3.232
+        ]
+      },
+      "parsing": {
+        "medianMs": 6.173,
+        "samplesMs": [
+          12.377,
+          4.313,
+          7.904,
+          6.173,
+          4.701
+        ]
+      },
+      "completion": {
+        "medianMs": 13.805,
+        "samplesMs": [
+          8.244,
+          18.673,
+          13.197,
+          16.358,
+          13.805
+        ]
+      },
+      "coldGraphIndex": {
+        "medianMs": 8.068,
+        "samplesMs": [
+          12.102,
+          9.267,
+          8.068,
+          7.076,
+          7.049
+        ]
+      },
+      "hotGraphIndex1000Reads": {
+        "medianMs": 0.09,
+        "samplesMs": [
+          0.086,
+          0.09,
+          0.233,
+          0.095,
+          0.08
+        ]
+      },
+      "oldInstancePage": {
+        "medianMs": 3.616,
+        "samplesMs": [
+          4.038,
+          3.547,
+          3.616,
+          3.688,
+          3.597
+        ]
+      },
+      "coldInstanceIndex": {
+        "medianMs": 3.613,
+        "samplesMs": [
+          3.806,
+          3.613,
+          3.654,
+          3.538,
+          3.573
+        ]
+      },
+      "hotInstanceIndex1000Reads": {
+        "medianMs": 0.143,
+        "samplesMs": [
+          0.143,
+          0.142,
+          0.155,
+          0.16,
+          0.076
+        ]
+      },
+      "indexedInstancePage": {
+        "medianMs": 0.052,
+        "samplesMs": [
+          0.169,
+          0.039,
+          0.036,
+          0.052,
+          0.052
+        ]
+      },
+      "latestSelectionScan": {
+        "medianMs": 0.024,
+        "samplesMs": [
+          0.016,
+          0.024,
+          0.024,
+          0.025,
+          0.021
+        ]
+      },
+      "missingSelectionScan": {
+        "medianMs": 3.811,
+        "samplesMs": [
+          3.837,
+          3.936,
+          3.811,
+          3.53,
+          3.655
+        ]
+      },
+      "indexedLatestSelection": {
+        "medianMs": 0.009,
+        "samplesMs": [
+          0.006,
+          0.009,
+          0.009,
+          0.009,
+          0.008
+        ]
+      },
+      "retainedHeapMiB": {
+        "parsedSummaries": 3.327,
+        "completedContextExtra": 1.056,
+        "graphAggregateIndexExtra": 0.339,
+        "instanceNumberIndexExtra": 0.12
+      },
+      "progressRetention": {
+        "progressEvents": 20000,
+        "completedPlusRetainedProgressMiB": 4.842,
+        "completedPlusIdentityOnlyMiB": 1.104,
+        "releasedProgressChainMiB": 3.738
+      }
+    },
+    {
+      "records": 100000,
+      "canonicalNodes": 3,
+      "jsonBytes": 32572398,
+      "jsonMiB": 31.063,
+      "bytesPerRecord": 325.724,
+      "serialization": {
+        "medianMs": 34.222,
+        "samplesMs": [
+          29.806,
+          36.667,
+          32.433,
+          38.931,
+          34.222
+        ]
+      },
+      "parsing": {
+        "medianMs": 51.463,
+        "samplesMs": [
+          53.316,
+          47.638,
+          49.879,
+          51.463,
+          54.115
+        ]
+      },
+      "completion": {
+        "medianMs": 88.824,
+        "samplesMs": [
+          96.985,
+          88.824,
+          84.409,
+          87.599,
+          96.419
+        ]
+      },
+      "coldGraphIndex": {
+        "medianMs": 101.269,
+        "samplesMs": [
+          91.645,
+          89.217,
+          101.269,
+          111.323,
+          207.292
+        ]
+      },
+      "hotGraphIndex1000Reads": {
+        "medianMs": 0.035,
+        "samplesMs": [
+          0.025,
+          0.115,
+          0.023,
+          0.066,
+          0.035
+        ]
+      },
+      "oldInstancePage": {
+        "medianMs": 43.832,
+        "samplesMs": [
+          43.832,
+          44.873,
+          43.249,
+          56.37,
+          41.526
+        ]
+      },
+      "coldInstanceIndex": {
+        "medianMs": 45.906,
+        "samplesMs": [
+          47.964,
+          53.02,
+          45.906,
+          44.246,
+          42.267
+        ]
+      },
+      "hotInstanceIndex1000Reads": {
+        "medianMs": 0.069,
+        "samplesMs": [
+          0.069,
+          0.081,
+          0.129,
+          0.065,
+          0.026
+        ]
+      },
+      "indexedInstancePage": {
+        "medianMs": 0.047,
+        "samplesMs": [
+          0.07,
+          0.073,
+          0.034,
+          0.043,
+          0.047
+        ]
+      },
+      "latestSelectionScan": {
+        "medianMs": 0.025,
+        "samplesMs": [
+          0.025,
+          0.156,
+          0.039,
+          0.022,
+          0.023
+        ]
+      },
+      "missingSelectionScan": {
+        "medianMs": 40.103,
+        "samplesMs": [
+          43.218,
+          40.103,
+          38.334,
+          43.363,
+          37.901
+        ]
+      },
+      "indexedLatestSelection": {
+        "medianMs": 0.009,
+        "samplesMs": [
+          0.009,
+          0.014,
+          0.016,
+          0.008,
+          0.005
+        ]
+      },
+      "retainedHeapMiB": {
+        "parsedSummaries": 33.494,
+        "completedContextExtra": 12.876,
+        "graphAggregateIndexExtra": 5.238,
+        "instanceNumberIndexExtra": 0.777
+      },
+      "progressRetention": {
+        "progressEvents": 200000,
+        "completedPlusRetainedProgressMiB": 50.25,
+        "completedPlusIdentityOnlyMiB": 12.866,
+        "releasedProgressChainMiB": 37.384
+      }
+    }
+  ]
+}

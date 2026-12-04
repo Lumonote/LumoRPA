@@ -4,7 +4,7 @@ import { $, html, toast, setStatus, pretty, reportError } from "./dom.js";
 import { call } from "./api.js";
 import { state } from "./state.js";
 import { BLANK_FLOW_TEMPLATE } from "./constants.js";
-import { parseYaml } from "./yaml.js";
+import { parseYaml, walkSteps } from "./yaml.js";
 import { renderActiveView } from "./editor/render.js";
 import { renderInspector } from "./editor/inspector.js";
 import { loadGraphLayout, copyGraphLayout } from "./editor/graph-layout-store.js";
@@ -42,18 +42,24 @@ export async function saveCurrentFlowAs() {
   if (!name) return;
   try {
     const previousPath = state.flowPath;
+    const previousFlow = state.flow;
+    const documentSequence = loadSequence;
     const path = await call("save_flow_as", { name, source });
     await copyGraphLayout(previousPath, path);
     await refreshFlows();
-    if (state.flowPath === previousPath) {
+    const summary = savedFlowSummary(state.examples.find((flow) => flow.path === path) || previousFlow, path, source, "user");
+    updateLibrarySummary(summary);
+    if (state.flowPath === previousPath && loadSequence === documentSequence) {
       state.flowPath = path;
       if (path !== previousPath) resetHistory();
       state.savedSource = source;
-      state.flow = { ...state.flow, path, source: "user", fileName: path.split(/[\\/]/).pop() };
+      state.flow = summary;
+      renderFlowHeading();
       await state.draftController?.move(previousPath);
       if (state.orphanDraftPath) { await state.draftController?.discard(state.orphanDraftPath); state.orphanDraftPath = null; }
-      renderActiveView(); renderInspector(); renderFlowList();
+      renderActiveView(); renderInspector();
     }
+    renderFlowList();
     toast("已另存", path, "ok");
   } catch (e) {
     toast("另存失败", String(e), "bad");
@@ -271,8 +277,7 @@ export async function loadFlow(path = state.flowPath) {
     state.selectedStepPath = null;
     state.selectedStepPaths?.clear();
     resetHistory();
-    $("flowTitle").textContent = flow.name || flow.id || flow.fileName || "未选择流程";
-    $("flowSubtitle").textContent = `${displayFlowSource(state.flow.source)} · ${flow.fileName} · ${flow.stepCount} 步 · ${flow.valid ? "校验通过" : "校验异常: " + flow.error}`;
+    renderFlowHeading();
     $("inputsJson").value = pretty(flow.valid ? defaultInputs(flow) : {});
     renderFlowList();
     renderFlowConfigCard();
@@ -334,6 +339,38 @@ function displayFlowSource(source) {
   })[source] || "流程文件";
 }
 
+function renderFlowHeading() {
+  const flow = state.flow;
+  if (!flow) return;
+  $("flowTitle").textContent = displayFlowName(flow);
+  $("flowSubtitle").textContent = `${displayFlowSource(flow.source)} · ${flow.fileName} · ${flow.stepCount ?? 0} 步 · ${flow.valid ? "校验通过" : "校验异常: " + flow.error}`;
+}
+
+// Derive display metadata from the snapshot confirmed on disk, never from a
+// potentially newer editor buffer. Saving does not rerun backend validation.
+function savedFlowSummary(previous, path, source, kind = previous?.source || "user") {
+  const summary = { ...previous, path, source: kind, fileName: path.split(/[\\/]/).pop() };
+  try {
+    const ast = parseYaml(source);
+    const metadata = ast.metadata || {};
+    Object.assign(summary, {
+      id: metadata.id ?? null, name: metadata.name ?? null,
+      version: metadata.version ?? null, description: metadata.description ?? null,
+      tags: Array.isArray(metadata.tags) ? metadata.tags : [],
+    });
+    let stepCount = 0;
+    walkSteps(ast.spec?.steps || [], () => stepCount++);
+    summary.stepCount = stepCount;
+  } catch { /* Save As can also preserve an unfinished YAML document. */ }
+  return summary;
+}
+
+function updateLibrarySummary(summary) {
+  const index = state.examples.findIndex((flow) => flow.path === summary.path);
+  if (index < 0) state.examples = [...state.examples, summary];
+  else state.examples = state.examples.map((flow, row) => row === index ? summary : flow);
+}
+
 export function defaultInputs(flow) {
   const out = {};
   for (const input of flow.inputs || []) {
@@ -374,6 +411,8 @@ export async function ensureCurrentFlowSaved() {
 const pendingSaves = new Map();
 
 async function persistFlowSource(path, source) {
+  const previousFlow = state.flow;
+  const documentSequence = loadSequence;
   let pending = pendingSaves.get(path);
   if (!pending) {
     pending = {
@@ -385,7 +424,7 @@ async function persistFlowSource(path, source) {
   }
   // An older disk write must finish before a newer snapshot is saved. Example
   // copies share the same queue while their original path is still in flight.
-  const persist = () => writeFlowSource(pending, source);
+  const persist = () => writeFlowSource(pending, source, previousFlow, documentSequence);
   const saving = pending.tail ? pending.tail.catch(() => {}).then(persist) : persist();
   pending.tail = saving;
   try { return await saving; }
@@ -397,7 +436,7 @@ async function persistFlowSource(path, source) {
   }
 }
 
-async function writeFlowSource(pending, source) {
+async function writeFlowSource(pending, source, previousFlow, documentSequence) {
   // Bundled examples are read-only. Keep the operator's edits in a user copy
   // and return its path so validate/run reads exactly the document just saved.
   const { path, example } = pending;
@@ -406,15 +445,18 @@ async function writeFlowSource(pending, source) {
   pendingSaves.set(savedPath, pending);
   await call("save_flow_source", { path: savedPath, source });
   if (savedPath !== path) await copyGraphLayout(path, savedPath);
-  if (state.flowPath === path || state.flowPath === savedPath) {
+  const summary = savedFlowSummary(previousFlow, savedPath, source, example ? "user" : previousFlow?.source);
+  updateLibrarySummary(summary);
+  if ((state.flowPath === path || state.flowPath === savedPath) && loadSequence === documentSequence) {
     const changedPath = state.flowPath !== savedPath;
     state.flowPath = savedPath;
     if (changedPath) resetHistory();
     state.savedSource = source;
-    if (example) state.flow = { ...state.flow, path: savedPath, source: "user", fileName: savedPath.split(/[\\/]/).pop() };
-    renderFlowConfigCard();
+    state.flow = summary;
+    renderFlowHeading();
     await state.draftController?.move(path);
   }
+  renderFlowList();
   if (example) {
     await refreshFlows().catch(() => {});
     toast("已保存到我的流程", savedPath, "ok");

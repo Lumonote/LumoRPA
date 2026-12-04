@@ -1,0 +1,8 @@
+{
+  "app": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/ui-test/LumoRPA UI Test.app",
+  "identifier": "io.lumorpa.automationtest",
+  "source_commit": "f5bc26d4e37b9d81de1267ad9e697d228bf5b32a",
+  "data_dir": "/Users/palmer/Library/Application Support/io.lumorpa.automationtest",
+  "build": "desktop-ui-build.json",
+  "interaction": "Codex Computer Use native accessibility"
+}

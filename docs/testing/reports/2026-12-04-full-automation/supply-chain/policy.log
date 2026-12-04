@@ -1,0 +1,11 @@
+$ /Users/palmer/.cargo/bin/cargo-deny --locked --offline --color never check --show-stats bans licenses sources
+2026-12-04 10:28:29 [ERROR] failed to fetch crates: error: failed to download `xcb v1.7.0`
+
+Caused by:
+  attempting to make an HTTP request, but --offline was specified
+
+2026-12-04 10:28:29 [ERROR] `cargo metadata` exited with an error: error: failed to download `alsa v0.9.1`
+
+Caused by:
+  attempting to make an HTTP request, but --offline was specified
+

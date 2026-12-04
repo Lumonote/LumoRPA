@@ -1,0 +1,2524 @@
+$ node --test --experimental-test-coverage
+TAP version 13
+# Subtest: approval review and preview preserve the saved text and quote untrusted names
+ok 1 - approval review and preview preserve the saved text and quote untrusted names
+  ---
+  duration_ms: 0.710916
+  type: 'test'
+  ...
+# Subtest: uncertain message can be reconciled without exposing a send action
+ok 2 - uncertain message can be reconciled without exposing a send action
+  ---
+  duration_ms: 0.131125
+  type: 'test'
+  ...
+# Subtest: work queues count distinct customers and intersect with platform and demand evidence
+ok 3 - work queues count distinct customers and intersect with platform and demand evidence
+  ---
+  duration_ms: 7.352667
+  type: 'test'
+  ...
+# Subtest: pending receipts block review of sibling drafts, but resolved ones do not
+ok 4 - pending receipts block review of sibling drafts, but resolved ones do not
+  ---
+  duration_ms: 0.369
+  type: 'test'
+  ...
+# Subtest: native window control is opt-in and visible in the scope review
+ok 5 - native window control is opt-in and visible in the scope review
+  ---
+  duration_ms: 0.6065
+  type: 'test'
+  ...
+# Subtest: selected platforms include zero-result platforms and evidence links keep their own origin
+ok 6 - selected platforms include zero-result platforms and evidence links keep their own origin
+  ---
+  duration_ms: 0.3535
+  type: 'test'
+  ...
+# Subtest: advanced policies preserve zero delays, JSON fallback and unrelated node fields
+ok 7 - advanced policies preserve zero delays, JSON fallback and unrelated node fields
+  ---
+  duration_ms: 7.391125
+  type: 'test'
+  ...
+# Subtest: advanced policy validation rejects lossy or invalid form values
+ok 8 - advanced policy validation rejects lossy or invalid form values
+  ---
+  duration_ms: 0.480209
+  type: 'test'
+  ...
+# Subtest: turning off retry and fallback clears policies while retaining other fields
+ok 9 - turning off retry and fallback clears policies while retaining other fields
+  ---
+  duration_ms: 0.11725
+  type: 'test'
+  ...
+# Subtest: failure outputs retain explicit null, false, zero, empty strings and string-like scalars
+ok 10 - failure outputs retain explicit null, false, zero, empty strings and string-like scalars
+  ---
+  duration_ms: 1.286125
+  type: 'test'
+  ...
+# Subtest: advanced form escapes source content and lists runtime retry categories
+ok 11 - advanced form escapes source content and lists runtime retry categories
+  ---
+  duration_ms: 0.724833
+  type: 'test'
+  ...
+# Subtest: path mutation edits only the selected duplicate ID within compact parallel branches
+ok 12 - path mutation edits only the selected duplicate ID within compact parallel branches
+  ---
+  duration_ms: 3.148875
+  type: 'test'
+  ...
+# Subtest: path mutation supports inline maps and non-id-first nodes without altering adjacent nodes
+ok 13 - path mutation supports inline maps and non-id-first nodes without altering adjacent nodes
+  ---
+  duration_ms: 1.183958
+  type: 'test'
+  ...
+# Subtest: path mutation refuses vanished nodes or shared YAML aliases
+ok 14 - path mutation refuses vanished nodes or shared YAML aliases
+  ---
+  duration_ms: 2.212667
+  type: 'test'
+  ...
+# Subtest: renders strengthened risk copy and redacts arguments
+ok 15 - renders strengthened risk copy and redacts arguments
+  ---
+  duration_ms: 8.231458
+  type: 'test'
+  ...
+# Subtest: binds approvals to the visible plan hash and rejects stale responses
+ok 16 - binds approvals to the visible plan hash and rejects stale responses
+  ---
+  duration_ms: 0.895542
+  type: 'test'
+  ...
+# Subtest: rejects stale rejection requests as well as stale approvals
+ok 17 - rejects stale rejection requests as well as stale approvals
+  ---
+  duration_ms: 0.139916
+  type: 'test'
+  ...
+# Subtest: strengthened approval requires a separate confirmation before IPC
+ok 18 - strengthened approval requires a separate confirmation before IPC
+  ---
+  duration_ms: 0.196375
+  type: 'test'
+  ...
+# Subtest: a plan changed during strengthened confirmation cannot be approved
+ok 19 - a plan changed during strengthened confirmation cannot be approved
+  ---
+  duration_ms: 0.421208
+  type: 'test'
+  ...
+# Subtest: run controls are unavailable for idle and finished runs
+ok 20 - run controls are unavailable for idle and finished runs
+  ---
+  duration_ms: 0.217375
+  type: 'test'
+  ...
+# Subtest: projects serial and parallel plan events deterministically
+ok 21 - projects serial and parallel plan events deterministically
+  ---
+  duration_ms: 9.966083
+  type: 'test'
+  ...
+# Subtest: ignores duplicate and out-of-order events
+ok 22 - ignores duplicate and out-of-order events
+  ---
+  duration_ms: 0.113875
+  type: 'test'
+  ...
+# Subtest: tracks retries replans and terminal node state
+ok 23 - tracks retries replans and terminal node state
+  ---
+  duration_ms: 0.385292
+  type: 'test'
+  ...
+# Subtest: pending approvals survive log truncation and clear only for the resolved node and plan
+ok 24 - pending approvals survive log truncation and clear only for the resolved node and plan
+  ---
+  duration_ms: 8.685042
+  type: 'test'
+  ...
+# Subtest: a paused run stays paused when an approval is resolved
+ok 25 - a paused run stays paused when an approval is resolved
+  ---
+  duration_ms: 0.111334
+  type: 'test'
+  ...
+# Subtest: foreign run approvals cannot replace the active run projection
+ok 26 - foreign run approvals cannot replace the active run projection
+  ---
+  duration_ms: 0.093542
+  type: 'test'
+  ...
+# Subtest: late pause and resume events cannot reopen a terminal run
+ok 27 - late pause and resume events cannot reopen a terminal run
+  ---
+  duration_ms: 0.188833
+  type: 'test'
+  ...
+# Subtest: selects concise safe feedback and honors quiet mode
+ok 28 - selects concise safe feedback and honors quiet mode
+  ---
+  duration_ms: 1.203041
+  type: 'test'
+  ...
+# Subtest: caps logs and reports dropped events with redaction
+ok 29 - caps logs and reports dropped events with redaction
+  ---
+  duration_ms: 7.216875
+  type: 'test'
+  ...
+# Subtest: subscribes before restoring persisted events and fills sequence gaps
+ok 30 - subscribes before restoring persisted events and fills sequence gaps
+  ---
+  duration_ms: 1.184375
+  type: 'test'
+  ...
+# Subtest: latest follows real run ids and restores the backend's nested plan payload
+ok 31 - latest follows real run ids and restores the backend's nested plan payload
+  ---
+  duration_ms: 0.483125
+  type: 'test'
+  ...
+# Subtest: buffers events during restore without switching back to an older run
+ok 32 - buffers events during restore without switching back to an older run
+  ---
+  duration_ms: 0.4655
+  type: 'test'
+  ...
+# Subtest: fixed run subscriptions ignore other runs and stop publishing after disposal
+ok 33 - fixed run subscriptions ignore other runs and stop publishing after disposal
+  ---
+  duration_ms: 0.240833
+  type: 'test'
+  ...
+# Subtest: capsule run navigation awaits opening the exact run and returns the listener disposer
+ok 34 - capsule run navigation awaits opening the exact run and returns the listener disposer
+  ---
+  duration_ms: 2.315458
+  type: 'test'
+  ...
+# Subtest: capsule run navigation ignores invalid run ids and reports navigation errors
+ok 35 - capsule run navigation ignores invalid run ids and reports navigation errors
+  ---
+  duration_ms: 0.600458
+  type: 'test'
+  ...
+# Subtest: normalizes backend toast payloads for the existing toast helper
+ok 36 - normalizes backend toast payloads for the existing toast helper
+  ---
+  duration_ms: 0.099333
+  type: 'test'
+  ...
+# Subtest: reduces step and log progress without requesting a persisted-run refresh
+ok 37 - reduces step and log progress without requesting a persisted-run refresh
+  ---
+  duration_ms: 0.164209
+  type: 'test'
+  ...
+# Subtest: maps error/unknown toast kinds onto the ok/warn/bad palette
+ok 38 - maps error/unknown toast kinds onto the ok/warn/bad palette
+  ---
+  duration_ms: 0.127
+  type: 'test'
+  ...
+# Subtest: a failed step marks the run status and a new runId resets progress
+ok 39 - a failed step marks the run status and a new runId resets progress
+  ---
+  duration_ms: 0.064625
+  type: 'test'
+  ...
+# Subtest: caps buffered log lines and counts dropped ones
+ok 40 - caps buffered log lines and counts dropped ones
+  ---
+  duration_ms: 7.99275
+  type: 'test'
+  ...
+# Subtest: attaches exactly once per element+key across repeated calls
+ok 41 - attaches exactly once per element+key across repeated calls
+  ---
+  duration_ms: 4.310917
+  type: 'test'
+  ...
+# Subtest: a different key on the same element attaches again
+ok 42 - a different key on the same element attaches again
+  ---
+  duration_ms: 0.085959
+  type: 'test'
+  ...
+# Subtest: a fresh element with the same key attaches independently
+ok 43 - a fresh element with the same key attaches independently
+  ---
+  duration_ms: 0.050292
+  type: 'test'
+  ...
+# Subtest: null element is a safe no-op
+ok 44 - null element is a safe no-op
+  ---
+  duration_ms: 0.039917
+  type: 'test'
+  ...
+# Subtest: attach receives the element itself
+ok 45 - attach receives the element itself
+  ---
+  duration_ms: 0.109458
+  type: 'test'
+  ...
+# Subtest: server rows escape labels and expose transport and health
+ok 46 - server rows escape labels and expose transport and health
+  ---
+  duration_ms: 1.657375
+  type: 'test'
+  ...
+# Subtest: server and skill renderers provide useful empty states
+ok 47 - server and skill renderers provide useful empty states
+  ---
+  duration_ms: 0.316042
+  type: 'test'
+  ...
+# Subtest: import preview never leaks secret candidates or config values
+ok 48 - import preview never leaks secret candidates or config values
+  ---
+  duration_ms: 0.421
+  type: 'test'
+  ...
+# Subtest: tool schema is escaped and pretty printed
+ok 49 - tool schema is escaped and pretty printed
+  ---
+  duration_ms: 0.357083
+  type: 'test'
+  ...
+# Subtest: skill rows escape content
+ok 50 - skill rows escape content
+  ---
+  duration_ms: 0.336834
+  type: 'test'
+  ...
+# Subtest: agent profiles render tool and token budgets
+ok 51 - agent profiles render tool and token budgets
+  ---
+  duration_ms: 45.431375
+  type: 'test'
+  ...
+# Subtest: switching to en renders the English surface
+ok 52 - switching to en renders the English surface
+  ---
+  duration_ms: 1.854166
+  type: 'test'
+  ...
+# Subtest: zh-CN keeps the default surface after switching back
+ok 53 - zh-CN keeps the default surface after switching back
+  ---
+  duration_ms: 0.120875
+  type: 'test'
+  ...
+# Subtest: host snapshots restore related task and reject late or malformed revisions
+ok 54 - host snapshots restore related task and reject late or malformed revisions
+  ---
+  duration_ms: 3.010125
+  type: 'test'
+  ...
+# Subtest: snapshot restoration subscribes first and does not overwrite a newer live task
+ok 55 - snapshot restoration subscribes first and does not overwrite a newer live task
+  ---
+  duration_ms: 5.779959
+  type: 'test'
+  ...
+# Subtest: live state and batched audio preserve input node, focus, draft, and safe result text
+ok 56 - live state and batched audio preserve input node, focus, draft, and safe result text
+  ---
+  duration_ms: 0.981666
+  type: 'test'
+  ...
+# Subtest: task output stays complete in its scroll region while the composer keeps stable nodes
+ok 57 - task output stays complete in its scroll region while the composer keeps stable nodes
+  ---
+  duration_ms: 0.645292
+  type: 'test'
+  ...
+# Subtest: text submit never opens microphone, prevents duplicates and preserves newer edits
+ok 58 - text submit never opens microphone, prevents duplicates and preserves newer edits
+  ---
+  duration_ms: 1.482458
+  type: 'test'
+  ...
+# Subtest: failed submissions retain draft, show an error, and allow retry
+ok 59 - failed submissions retain draft, show an error, and allow retry
+  ---
+  duration_ms: 4.527166
+  type: 'test'
+  ...
+# Subtest: a completed text task permits the next command while preserving genuine voice input
+ok 60 - a completed text task permits the next command while preserving genuine voice input
+  ---
+  duration_ms: 6.976083
+  type: 'test'
+  ...
+# Subtest: controls bind displayed run, catch stale errors, and expand after successful resize
+ok 61 - controls bind displayed run, catch stale errors, and expand after successful resize
+  ---
+  duration_ms: 3.924459
+  type: 'test'
+  ...
+# Subtest: panel keyboard focus moves after resize controls are reenabled and survives failed or disposed actions
+ok 62 - panel keyboard focus moves after resize controls are reenabled and survives failed or disposed actions
+  ---
+  duration_ms: 5.0565
+  type: 'test'
+  ...
+# Subtest: Escape during IME composition leaves the draft and panel open until ordinary Escape
+ok 63 - Escape during IME composition leaves the draft and panel open until ordinary Escape
+  ---
+  duration_ms: 0.917
+  type: 'test'
+  ...
+# Subtest: remount and disposal release subscriptions including a listener still installing
+ok 64 - remount and disposal release subscriptions including a listener still installing
+  ---
+  duration_ms: 0.484875
+  type: 'test'
+  ...
+# Subtest: microphone mute still permits text, panel expansion restores, and initial output escapes markup
+ok 65 - microphone mute still permits text, panel expansion restores, and initial output escapes markup
+  ---
+  duration_ms: 0.747375
+  type: 'test'
+  ...
+# Subtest: categoryOf groups implemented but previously hidden action families
+ok 66 - categoryOf groups implemented but previously hidden action families
+  ---
+  duration_ms: 1.01975
+  type: 'test'
+  ...
+# Subtest: zhAction gives user-facing labels for advanced implemented actions
+ok 67 - zhAction gives user-facing labels for advanced implemented actions
+  ---
+  duration_ms: 0.303875
+  type: 'test'
+  ...
+# Subtest: identical inputs produce no adds or removes
+ok 68 - identical inputs produce no adds or removes
+  ---
+  duration_ms: 15.426458
+  type: 'test'
+  ...
+# Subtest: a changed line counts one del and one add in place
+ok 69 - a changed line counts one del and one add in place
+  ---
+  duration_ms: 0.1635
+  type: 'test'
+  ...
+# Subtest: pure insertion keeps surrounding lines as same
+ok 70 - pure insertion keeps surrounding lines as same
+  ---
+  duration_ms: 0.06725
+  type: 'test'
+  ...
+# Subtest: empty old text marks every line added
+ok 71 - empty old text marks every line added
+  ---
+  duration_ms: 0.059333
+  type: 'test'
+  ...
+# Subtest: oversized middles fall back to block replace but still count
+ok 72 - oversized middles fall back to block replace but still count
+  ---
+  duration_ms: 0.157
+  type: 'test'
+  ...
+# Subtest: draft autosave preserves invalid YAML and serializes a newer edit after an old write
+ok 73 - draft autosave preserves invalid YAML and serializes a newer edit after an old write
+  ---
+  duration_ms: 26.156375
+  type: 'test'
+  ...
+# Subtest: a save acknowledgement cannot delete the newer unsaved revision
+ok 74 - a save acknowledgement cannot delete the newer unsaved revision
+  ---
+  duration_ms: 0.48025
+  type: 'test'
+  ...
+# Subtest: draft storage failures reject flush and prevent exit confirmation
+ok 75 - draft storage failures reject flush and prevent exit confirmation
+  ---
+  duration_ms: 1.933625
+  type: 'test'
+  ...
+# Subtest: exit waits for durable draft flush, cancellation does not confirm, and save errors stop exit
+ok 76 - exit waits for durable draft flush, cancellation does not confirm, and save errors stop exit
+  ---
+  duration_ms: 0.391916
+  type: 'test'
+  ...
+# Subtest: recovery distinguishes changed disk content and leaves the disk baseline intact
+ok 77 - recovery distinguishes changed disk content and leaves the disk baseline intact
+  ---
+  duration_ms: 0.177167
+  type: 'test'
+  ...
+# Subtest: a failed draft listing followed by a clean disk load cannot delete unseen recovery data
+ok 78 - a failed draft listing followed by a clean disk load cannot delete unseen recovery data
+  ---
+  duration_ms: 0.409959
+  type: 'test'
+  ...
+# Subtest: rapid flow switching keeps the latest document when older reads finish late
+ok 79 - rapid flow switching keeps the latest document when older reads finish late
+  ---
+  duration_ms: 14.945375
+  type: 'test'
+  ...
+# Subtest: failed source reads preserve the current editor instead of loading an error comment
+ok 80 - failed source reads preserve the current editor instead of loading an error comment
+  ---
+  duration_ms: 41.488958
+  type: 'test'
+  ...
+# Subtest: edits made while another document is loading are preserved
+ok 81 - edits made while another document is loading are preserved
+  ---
+  duration_ms: 0.891833
+  type: 'test'
+  ...
+# Subtest: save-and-switch preserves edits made while the save is pending
+ok 82 - save-and-switch preserves edits made while the save is pending
+  ---
+  duration_ms: 3.933458
+  type: 'test'
+  ...
+# Subtest: switching documents clears the previous flow's debug resume and breakpoints
+ok 83 - switching documents clears the previous flow's debug resume and breakpoints
+  ---
+  duration_ms: 1.077417
+  type: 'test'
+  ...
+# Subtest: a malformed document remains editable without retaining the previous AST or inputs
+ok 84 - a malformed document remains editable without retaining the previous AST or inputs
+  ---
+  duration_ms: 24.655459
+  type: 'test'
+  ...
+# Subtest: save acknowledgement preserves edits made while disk write is pending
+ok 85 - save acknowledgement preserves edits made while disk write is pending
+  ---
+  duration_ms: 0.912125
+  type: 'test'
+  ...
+# Subtest: overlapping saves write in request order before switching documents
+ok 86 - overlapping saves write in request order before switching documents
+  ---
+  duration_ms: 2.299291
+  type: 'test'
+  ...
+# Subtest: editing a bundled example saves a user copy and executes that copy
+ok 87 - editing a bundled example saves a user copy and executes that copy
+  ---
+  duration_ms: 6.287166
+  type: 'test'
+  ...
+# Subtest: overlapping example saves reuse one user copy and retain the latest edit
+ok 88 - overlapping example saves reuse one user copy and retain the latest edit
+  ---
+  duration_ms: 0.550917
+  type: 'test'
+  ...
+# Subtest: cancelling while the editor saves prevents execution
+ok 89 - cancelling while the editor saves prevents execution
+  ---
+  duration_ms: 0.337417
+  type: 'test'
+  ...
+# Subtest: run_flow saves the edited snapshot before execution and retains its target
+ok 90 - run_flow saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.32275
+  type: 'test'
+  ...
+# Subtest: run_step saves the edited snapshot before execution and retains its target
+ok 91 - run_step saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.308209
+  type: 'test'
+  ...
+# Subtest: debug_flow saves the edited snapshot before execution and retains its target
+ok 92 - debug_flow saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.617792
+  type: 'test'
+  ...
+# Subtest: a failed execution shows its persisted step error and unlocks controls
+ok 93 - a failed execution shows its persisted step error and unlocks controls
+  ---
+  duration_ms: 1.657125
+  type: 'test'
+  ...
+# Subtest: a second execution request cannot overlap the active editor run
+ok 94 - a second execution request cannot overlap the active editor run
+  ---
+  duration_ms: 0.389291
+  type: 'test'
+  ...
+# Subtest: late artifact replies cannot replace the newer run's artifacts
+ok 95 - late artifact replies cannot replace the newer run's artifacts
+  ---
+  duration_ms: 0.40675
+  type: 'test'
+  ...
+# Subtest: progress arriving while final artifacts load cannot replace final output
+ok 96 - progress arriving while final artifacts load cannot replace final output
+  ---
+  duration_ms: 0.549666
+  type: 'test'
+  ...
+# Subtest: cancelling a known editor run never falls back to a background run
+ok 97 - cancelling a known editor run never falls back to a background run
+  ---
+  duration_ms: 0.392625
+  type: 'test'
+  ...
+# Subtest: background and delayed progress cannot overwrite the editor result
+ok 98 - background and delayed progress cannot overwrite the editor result
+  ---
+  duration_ms: 1.078834
+  type: 'test'
+  ...
+# Subtest: scalar JSON values are visible in both timeline and historical results
+ok 99 - scalar JSON values are visible in both timeline and historical results
+  ---
+  duration_ms: 133.133042
+  type: 'test'
+  ...
+# Subtest: historical selection stays consistent when older cost responses finish late
+ok 100 - historical selection stays consistent when older cost responses finish late
+  ---
+  duration_ms: 0.223458
+  type: 'test'
+  ...
+# Subtest: node result selection keeps loop instances and source identity isolated
+ok 101 - node result selection keeps loop instances and source identity isolated
+  ---
+  duration_ms: 77.805041
+  type: 'test'
+  ...
+# Subtest: history and step pages request explicit cursors without full payload calls
+ok 102 - history and step pages request explicit cursors without full payload calls
+  ---
+  duration_ms: 3.977542
+  type: 'test'
+  ...
+# Subtest: large table preview renders a bounded number of rows and columns
+ok 103 - large table preview renders a bounded number of rows and columns
+  ---
+  duration_ms: 78.170667
+  type: 'test'
+  ...
+# Subtest: nested single-step IPC includes exact selection path and maps its response
+ok 104 - nested single-step IPC includes exact selection path and maps its response
+  ---
+  duration_ms: 2.149833
+  type: 'test'
+  ...
+# Subtest: late per-step payload replies cannot replace the newer selected result
+ok 105 - late per-step payload replies cannot replace the newer selected result
+  ---
+  duration_ms: 12.401084
+  type: 'test'
+  ...
+# Subtest: result focus round trip preserves the selected loop instance
+ok 106 - result focus round trip preserves the selected loop instance
+  ---
+  duration_ms: 2.639792
+  type: 'test'
+  ...
+# Subtest: loop instance pages retain every result and navigate using exact global row indices
+ok 107 - loop instance pages retain every result and navigate using exact global row indices
+  ---
+  duration_ms: 80.420583
+  type: 'test'
+  ...
+# Subtest: selecting an unrun node invalidates an older deferred result
+ok 108 - selecting an unrun node invalidates an older deferred result
+  ---
+  duration_ms: 2.134
+  type: 'test'
+  ...
+# Subtest: closing the result drawer cancels its pending payload
+ok 109 - closing the result drawer cancels its pending payload
+  ---
+  duration_ms: 1.153125
+  type: 'test'
+  ...
+# Subtest: an empty history page retains navigation to the previous page
+ok 110 - an empty history page retains navigation to the previous page
+  ---
+  duration_ms: 0.185083
+  type: 'test'
+  ...
+# Subtest: AI cost rows use bounded cursor pages and preserve previous navigation
+ok 111 - AI cost rows use bounded cursor pages and preserve previous navigation
+  ---
+  duration_ms: 7.063916
+  type: 'test'
+  ...
+# Subtest: history defaults do not focus graph and async output retains its button
+ok 112 - history defaults do not focus graph and async output retains its button
+  ---
+  duration_ms: 1.962625
+  type: 'test'
+  ...
+# Subtest: data link edits the target parameter while retaining policies, custom fields and surrounding YAML
+ok 113 - data link edits the target parameter while retaining policies, custom fields and surrounding YAML
+  ---
+  duration_ms: 9.153792
+  type: 'test'
+  ...
+# Subtest: replacement confirmation preserves false, zero and structured values as meaningful inputs
+ok 114 - replacement confirmation preserves false, zero and structured values as meaningful inputs
+  ---
+  duration_ms: 3.153334
+  type: 'test'
+  ...
+# Subtest: reconnecting an identical full reference is a byte-preserving no-op
+ok 115 - reconnecting an identical full reference is a byte-preserving no-op
+  ---
+  duration_ms: 0.422959
+  type: 'test'
+  ...
+# Subtest: disconnect removes only an exact source result parameter and retains all other fields
+ok 116 - disconnect removes only an exact source result parameter and retains all other fields
+  ---
+  duration_ms: 3.790208
+  type: 'test'
+  ...
+# Subtest: links reject self references, future dependencies and cross-branch scopes
+ok 117 - links reject self references, future dependencies and cross-branch scopes
+  ---
+  duration_ms: 3.697416
+  type: 'test'
+  ...
+# Subtest: ambiguous IDs, invalid paths and dangerous parameter names never produce an edit
+ok 118 - ambiguous IDs, invalid paths and dangerous parameter names never produce an edit
+  ---
+  duration_ms: 2.068
+  type: 'test'
+  ...
+# Subtest: hyphenated step IDs use template bracket access rather than a subtraction expression
+ok 119 - hyphenated step IDs use template bracket access rather than a subtraction expression
+  ---
+  duration_ms: 43.741042
+  type: 'test'
+  ...
+# Subtest: shared target aliases fail before any source can be applied
+ok 120 - shared target aliases fail before any source can be applied
+  ---
+  duration_ms: 0.328917
+  type: 'test'
+  ...
+# Subtest: legacy parallel do entries are isolated branches, not sequential data sources
+ok 121 - legacy parallel do entries are isolated branches, not sequential data sources
+  ---
+  duration_ms: 14.165375
+  type: 'test'
+  ...
+# Subtest: field links generate safe nested access and disconnect only the selected field
+ok 122 - field links generate safe nested access and disconnect only the selected field
+  ---
+  duration_ms: 5.221875
+  type: 'test'
+  ...
+# Subtest: known incompatible types fail before producing a source edit; dynamic fields stay connectable
+ok 123 - known incompatible types fail before producing a source edit; dynamic fields stay connectable
+  ---
+  duration_ms: 41.349292
+  type: 'test'
+  ...
+# Subtest: canvas insertion stays inside steps before outputs and retains untouched source
+ok 124 - canvas insertion stays inside steps before outputs and retains untouched source
+  ---
+  duration_ms: 7.419333
+  type: 'test'
+  ...
+# Subtest: empty inline steps can receive a node without losing comments or outputs
+ok 125 - empty inline steps can receive a node without losing comments or outputs
+  ---
+  duration_ms: 0.344791
+  type: 'test'
+  ...
+# Subtest: new nodes have deterministic unique IDs including nested collisions
+ok 126 - new nodes have deterministic unique IDs including nested collisions
+  ---
+  duration_ms: 0.504792
+  type: 'test'
+  ...
+# Subtest: selection follows a stable node through insertion, reorder and deletion
+ok 127 - selection follows a stable node through insertion, reorder and deletion
+  ---
+  duration_ms: 0.842125
+  type: 'test'
+  ...
+# Subtest: selection distinguishes identical child IDs in do and else after insertion changes numeric paths
+ok 128 - selection distinguishes identical child IDs in do and else after insertion changes numeric paths
+  ---
+  duration_ms: 0.519167
+  type: 'test'
+  ...
+# Subtest: ambiguous sibling IDs and ancestors clear selection instead of guessing the old index
+ok 129 - ambiguous sibling IDs and ancestors clear selection instead of guessing the old index
+  ---
+  duration_ms: 0.886708
+  type: 'test'
+  ...
+# Subtest: empty null and inline steps retain configured input types and unknown fields
+ok 130 - empty null and inline steps retain configured input types and unknown fields
+  ---
+  duration_ms: 3.0045
+  type: 'test'
+  ...
+# Subtest: nonempty inline steps append inside the sequence without changing surrounding flow mappings
+ok 131 - nonempty inline steps append inside the sequence without changing surrounding flow mappings
+  ---
+  duration_ms: 1.07525
+  type: 'test'
+  ...
+# Subtest: append preserves a trailing literal block scalar and rejects invalid step structures
+ok 132 - append preserves a trailing literal block scalar and rejects invalid step structures
+  ---
+  duration_ms: 2.058916
+  type: 'test'
+  ...
+# Subtest: path insertion chooses the exact do or else sibling despite duplicate IDs
+ok 133 - path insertion chooses the exact do or else sibling despite duplicate IDs
+  ---
+  duration_ms: 11.660708
+  type: 'test'
+  ...
+# Subtest: path insertion supports inline nested lists and non-id-first mappings
+ok 134 - path insertion supports inline nested lists and non-id-first mappings
+  ---
+  duration_ms: 5.678084
+  type: 'test'
+  ...
+# Subtest: fit includes nodes in negative world space and centers their full bounds
+ok 135 - fit includes nodes in negative world space and centers their full bounds
+  ---
+  duration_ms: 1.220708
+  type: 'test'
+  ...
+# Subtest: result navigation from code mode rebuilds the current flow before locating its node
+ok 136 - result navigation from code mode rebuilds the current flow before locating its node
+  ---
+  duration_ms: 77.534208
+  type: 'test'
+  ...
+# Subtest: a dormant canvas transform cannot persist another flow's viewport
+ok 137 - a dormant canvas transform cannot persist another flow's viewport
+  ---
+  duration_ms: 7.478209
+  type: 'test'
+  ...
+# Subtest: dragged group members update the visible frame and its fit bounds
+ok 138 - dragged group members update the visible frame and its fit bounds
+  ---
+  duration_ms: 1.390208
+  type: 'test'
+  ...
+# Subtest: cancelling a route drag after switching flows restores only the original layout
+ok 139 - cancelling a route drag after switching flows restores only the original layout
+  ---
+  duration_ms: 12.356792
+  type: 'test'
+  ...
+# Subtest: layout-only movement and arrange undo/redo retain identical executable source and persisted coordinates
+ok 140 - layout-only movement and arrange undo/redo retain identical executable source and persisted coordinates
+  ---
+  duration_ms: 189.822958
+  type: 'test'
+  ...
+# Subtest: source insertion and layout coordinates undo together while branch selection follows its stable identity
+ok 141 - source insertion and layout coordinates undo together while branch selection follows its stable identity
+  ---
+  duration_ms: 10.477541
+  type: 'test'
+  ...
+# Subtest: history snapshots own deep layout copies across repeated restore and subsequent mutations
+ok 142 - history snapshots own deep layout copies across repeated restore and subsequent mutations
+  ---
+  duration_ms: 2.193792
+  type: 'test'
+  ...
+# Subtest: undo restores only the current flow layout and breakpoints
+ok 143 - undo restores only the current flow layout and breakpoints
+  ---
+  duration_ms: 0.411833
+  type: 'test'
+  ...
+# Subtest: sidecar layouts load across machines, save captured snapshots in order, and copy with flow
+ok 144 - sidecar layouts load across machines, save captured snapshots in order, and copy with flow
+  ---
+  duration_ms: 1.54775
+  type: 'test'
+  ...
+# Subtest: failed disk writes preserve local edits on reload and clear pending only after retry
+ok 145 - failed disk writes preserve local edits on reload and clear pending only after retry
+  ---
+  duration_ms: 1.513042
+  type: 'test'
+  ...
+# Subtest: layout loading sanitizes edited sidecars and unsaved local cache before use
+ok 146 - layout loading sanitizes edited sidecars and unsaved local cache before use
+  ---
+  duration_ms: 1.479708
+  type: 'test'
+  ...
+# Subtest: graph model arranges execution horizontally and retains every parameter port
+ok 147 - graph model arranges execution horizontally and retains every parameter port
+  ---
+  duration_ms: 2.507708
+  type: 'test'
+  ...
+# Subtest: nested control blocks have explicit branch labels and nonoverlapping lanes
+ok 148 - nested control blocks have explicit branch labels and nonoverlapping lanes
+  ---
+  duration_ms: 0.695084
+  type: 'test'
+  ...
+# Subtest: port geometry follows complete input and branch rows and result footer
+ok 149 - port geometry follows complete input and branch rows and result footer
+  ---
+  duration_ms: 0.310084
+  type: 'test'
+  ...
+# Subtest: saved positions follow stable IDs through insert, reorder and branch scopes
+ok 150 - saved positions follow stable IDs through insert, reorder and branch scopes
+  ---
+  duration_ms: 0.434583
+  type: 'test'
+  ...
+# Subtest: ambiguous sibling IDs and descendants cannot inherit an unrelated saved layout
+ok 151 - ambiguous sibling IDs and descendants cannot inherit an unrelated saved layout
+  ---
+  duration_ms: 0.391292
+  type: 'test'
+  ...
+# Subtest: data dependencies resolve unique IDs across nested input objects without inventing ports
+ok 152 - data dependencies resolve unique IDs across nested input objects without inventing ports
+  ---
+  duration_ms: 1.08475
+  type: 'test'
+  ...
+# Subtest: template subtraction and printed reference-like literals do not create false data links
+ok 153 - template subtraction and printed reference-like literals do not create false data links
+  ---
+  duration_ms: 0.333459
+  type: 'test'
+  ...
+# Subtest: schema input ports include missing properties, types and requirements without changing source values
+ok 154 - schema input ports include missing properties, types and requirements without changing source values
+  ---
+  duration_ms: 0.315375
+  type: 'test'
+  ...
+# Subtest: branch lane placement accounts for schema-only input height
+ok 155 - branch lane placement accounts for schema-only input height
+  ---
+  duration_ms: 0.32225
+  type: 'test'
+  ...
+# Subtest: runtime paths match conditional and try scopes while loop iterations remain canonical
+ok 156 - runtime paths match conditional and try scopes while loop iterations remain canonical
+  ---
+  duration_ms: 0.338125
+  type: 'test'
+  ...
+# Subtest: parallel branches and legacy do entries use independent VM branch paths
+ok 157 - parallel branches and legacy do entries use independent VM branch paths
+  ---
+  duration_ms: 1.23225
+  type: 'test'
+  ...
+# Subtest: data edges omit globally ambiguous IDs instead of choosing a wrong branch
+ok 158 - data edges omit globally ambiguous IDs instead of choosing a wrong branch
+  ---
+  duration_ms: 0.261375
+  type: 'test'
+  ...
+# Subtest: bounds include negative saved coordinates and reject invalid positions
+ok 159 - bounds include negative saved coordinates and reject invalid positions
+  ---
+  duration_ms: 0.331584
+  type: 'test'
+  ...
+# Subtest: recursive YAML step and parameter aliases project once without recursing forever
+ok 160 - recursive YAML step and parameter aliases project once without recursing forever
+  ---
+  duration_ms: 1.545125
+  type: 'test'
+  ...
+# Subtest: the same nonrecursive YAML alias expands independently in distinct branches
+ok 161 - the same nonrecursive YAML alias expands independently in distinct branches
+  ---
+  duration_ms: 0.327041
+  type: 'test'
+  ...
+# Subtest: declared output fields have distinct ports and field references use their geometry
+ok 162 - declared output fields have distinct ports and field references use their geometry
+  ---
+  duration_ms: 0.2605
+  type: 'test'
+  ...
+# Subtest: fit includes all endpoints of 80, 200 and 1000 nodes and negative coordinates
+ok 163 - fit includes all endpoints of 80, 200 and 1000 nodes and negative coordinates
+  ---
+  duration_ms: 72.368291
+  type: 'test'
+  ...
+# Subtest: folded control hides descendants, preserves boundary edges and source identity
+ok 164 - folded control hides descendants, preserves boundary edges and source identity
+  ---
+  duration_ms: 2.249792
+  type: 'test'
+  ...
+# Subtest: collapsed group retains all external links and expands without losing saved coordinates
+ok 165 - collapsed group retains all external links and expands without losing saved coordinates
+  ---
+  duration_ms: 0.549875
+  type: 'test'
+  ...
+# Subtest: search reaches hidden nodes and recursive parameter values safely
+ok 166 - search reaches hidden nodes and recursive parameter values safely
+  ---
+  duration_ms: 0.505459
+  type: 'test'
+  ...
+# Subtest: alignment and snapping preserve relative group spacing
+ok 167 - alignment and snapping preserve relative group spacing
+  ---
+  duration_ms: 0.358375
+  type: 'test'
+  ...
+# Subtest: route identity survives node insertion and source reorder
+ok 168 - route identity survives node insertion and source reorder
+  ---
+  duration_ms: 0.319792
+  type: 'test'
+  ...
+# Subtest: layout normalization preserves valid coordinates, folded state, routes and object references
+ok 169 - layout normalization preserves valid coordinates, folded state, routes and object references
+  ---
+  duration_ms: 0.273125
+  type: 'test'
+  ...
+# Subtest: layout normalization rejects malformed groups and nonfinite geometry without losing usable data
+ok 170 - layout normalization rejects malformed groups and nonfinite geometry without losing usable data
+  ---
+  duration_ms: 0.224542
+  type: 'test'
+  ...
+# Subtest: malformed persisted layout shapes cannot break graph projection
+ok 171 - malformed persisted layout shapes cannot break graph projection
+  ---
+  duration_ms: 0.314625
+  type: 'test'
+  ...
+# Subtest: saved viewport requires finite translation and a positive finite scale
+ok 172 - saved viewport requires finite translation and a positive finite scale
+  ---
+  duration_ms: 0.116833
+  type: 'test'
+  ...
+# Subtest: canvas execution state is isolated by exact flow path and source snapshot
+ok 173 - canvas execution state is isolated by exact flow path and source snapshot
+  ---
+  duration_ms: 0.891958
+  type: 'test'
+  ...
+# Subtest: background events and late progress after a final response cannot recolor nodes
+ok 174 - background events and late progress after a final response cannot recolor nodes
+  ---
+  duration_ms: 49.0025
+  type: 'test'
+  ...
+# Subtest: runtime branch scopes keep identical child IDs from sharing execution colors
+ok 175 - runtime branch scopes keep identical child IDs from sharing execution colors
+  ---
+  duration_ms: 66.577125
+  type: 'test'
+  ...
+# Subtest: nested loop iterations aggregate without stripping semantic branch scopes
+ok 176 - nested loop iterations aggregate without stripping semantic branch scopes
+  ---
+  duration_ms: 35.19275
+  type: 'test'
+  ...
+# Subtest: literal indexed leaf IDs remain exact and are not treated as loop scopes
+ok 177 - literal indexed leaf IDs remain exact and are not treated as loop scopes
+  ---
+  duration_ms: 0.140375
+  type: 'test'
+  ...
+# Subtest: literal indexed parent IDs never normalize as an undeclared loop
+ok 178 - literal indexed parent IDs never normalize as an undeclared loop
+  ---
+  duration_ms: 0.106166
+  type: 'test'
+  ...
+# Subtest: a final response requires the captured run identity and preserves loop durations
+ok 179 - a final response requires the captured run identity and preserves loop durations
+  ---
+  duration_ms: 6.547666
+  type: 'test'
+  ...
+# Subtest: failed and cancelled exits terminate running ancestors without erasing completed steps
+ok 180 - failed and cancelled exits terminate running ancestors without erasing completed steps
+  ---
+  duration_ms: 0.23925
+  type: 'test'
+  ...
+# Subtest: paused debug responses clear running colors and invalid durations stay absent
+ok 181 - paused debug responses clear running colors and invalid durations stay absent
+  ---
+  duration_ms: 0.154917
+  type: 'test'
+  ...
+# Subtest: production editor run captures a new context and projects matching live/final steps
+ok 182 - production editor run captures a new context and projects matching live/final steps
+  ---
+  duration_ms: 12.504875
+  type: 'test'
+  ...
+# Subtest: production IPC failure clears live running nodes when no persisted trace exists
+ok 183 - production IPC failure clears live running nodes when no persisted trace exists
+  ---
+  duration_ms: 0.286083
+  type: 'test'
+  ...
+# Subtest: nested single-step execution maps extracted runtime roots back to the selected subtree
+ok 184 - nested single-step execution maps extracted runtime roots back to the selected subtree
+  ---
+  duration_ms: 0.1025
+  type: 'test'
+  ...
+# Subtest: one indexed state projection is shared across all nodes in the same frame
+ok 185 - one indexed state projection is shared across all nodes in the same frame
+  ---
+  duration_ms: 39.174416
+  type: 'test'
+  ...
+# Subtest: incremental loop projections replace attempts without double counting and old contexts stay readable
+ok 186 - incremental loop projections replace attempts without double counting and old contexts stay readable
+  ---
+  duration_ms: 0.185959
+  type: 'test'
+  ...
+# Subtest: save as copies the layout and starts history at the new document
+ok 187 - save as copies the layout and starts history at the new document
+  ---
+  duration_ms: 58.6725
+  type: 'test'
+  ...
+# Subtest: saving a bundled example starts the user copy's history without rewriting the example layout
+ok 188 - saving a bundled example starts the user copy's history without rewriting the example layout
+  ---
+  duration_ms: 116.286833
+  type: 'test'
+  ...
+# Subtest: execution link moves the target subtree after its source and preserves unknown fields
+ok 189 - execution link moves the target subtree after its source and preserves unknown fields
+  ---
+  duration_ms: 51.97875
+  type: 'test'
+  ...
+# Subtest: upstream and downstream targets obey the same immediate-after semantics
+ok 190 - upstream and downstream targets obey the same immediate-after semantics
+  ---
+  duration_ms: 1.499291
+  type: 'test'
+  ...
+# Subtest: compact nested branches can be reordered without changing neighboring scopes
+ok 191 - compact nested branches can be reordered without changing neighboring scopes
+  ---
+  duration_ms: 1.431917
+  type: 'test'
+  ...
+# Subtest: literal block scalars retain exact parsed values after reordering
+ok 192 - literal block scalars retain exact parsed values after reordering
+  ---
+  duration_ms: 3.343042
+  type: 'test'
+  ...
+# Subtest: a reorder cannot move a result provider after its existing consumer
+ok 193 - a reorder cannot move a result provider after its existing consumer
+  ---
+  duration_ms: 1.269167
+  type: 'test'
+  ...
+# Subtest: dependencies inside a moved subtree and raw when conditions remain forward
+ok 194 - dependencies inside a moved subtree and raw when conditions remain forward
+  ---
+  duration_ms: 35.862125
+  type: 'test'
+  ...
+# Subtest: printed reference-like text does not invent dependencies
+ok 195 - printed reference-like text does not invent dependencies
+  ---
+  duration_ms: 2.662291
+  type: 'test'
+  ...
+# Subtest: ambiguous IDs, missing nodes, self links and crossed scopes fail without editing
+ok 196 - ambiguous IDs, missing nodes, self links and crossed scopes fail without editing
+  ---
+  duration_ms: 0.790625
+  type: 'test'
+  ...
+# Subtest: output ports expose only declared result fields and retain arbitrary JSON as any
+ok 197 - output ports expose only declared result fields and retain arbitrary JSON as any
+  ---
+  duration_ms: 5.933542
+  type: 'test'
+  ...
+# Subtest: type checks permit integer widening and dynamic JSON without inventing compatibility
+ok 198 - type checks permit integer widening and dynamic JSON without inventing compatibility
+  ---
+  duration_ms: 0.558834
+  type: 'test'
+  ...
+# Subtest: union and array contracts reject known incompatible alternatives
+ok 199 - union and array contracts reject known incompatible alternatives
+  ---
+  duration_ms: 0.123917
+  type: 'test'
+  ...
+# Subtest: closed contracts reject missing ports and optional source keys remain uncertain
+ok 200 - closed contracts reject missing ports and optional source keys remain uncertain
+  ---
+  duration_ms: 0.156042
+  type: 'test'
+  ...
+# Subtest: local references resolve with bounded recursion and do not resolve remote contracts
+ok 201 - local references resolve with bounded recursion and do not resolve remote contracts
+  ---
+  duration_ms: 0.093833
+  type: 'test'
+  ...
+# Subtest: an explicit undo save supersedes the older viewport timer
+ok 202 - an explicit undo save supersedes the older viewport timer
+  ---
+  duration_ms: 2.24875
+  type: 'test'
+  ...
+# Subtest: a viewport timer captures the latest document layout at flush time
+ok 203 - a viewport timer captures the latest document layout at flush time
+  ---
+  duration_ms: 1.125917
+  type: 'test'
+  ...
+# Subtest: reopening a flow flushes its scheduled layout before reading the sidecar
+ok 204 - reopening a flow flushes its scheduled layout before reading the sidecar
+  ---
+  duration_ms: 0.558458
+  type: 'test'
+  ...
+# Subtest: flushing viewport saves preserves document ownership across a flow switch
+ok 205 - flushing viewport saves preserves document ownership across a flow switch
+  ---
+  duration_ms: 0.515083
+  type: 'test'
+  ...
+# Subtest: screenToWorld maps viewport pixels into graph world coordinates
+ok 206 - screenToWorld maps viewport pixels into graph world coordinates
+  ---
+  duration_ms: 25.69025
+  type: 'test'
+  ...
+# Subtest: zoomGraphAt keeps the world point under the cursor fixed
+ok 207 - zoomGraphAt keeps the world point under the cursor fixed
+  ---
+  duration_ms: 0.121709
+  type: 'test'
+  ...
+# Subtest: zoomGraphAt clamps scale while preserving cursor focus
+ok 208 - zoomGraphAt clamps scale while preserving cursor focus
+  ---
+  duration_ms: 0.067125
+  type: 'test'
+  ...
+# Subtest: moveNodeByScreenDelta converts drag pixels into world coordinates
+ok 209 - moveNodeByScreenDelta converts drag pixels into world coordinates
+  ---
+  duration_ms: 0.056791
+  type: 'test'
+  ...
+# Subtest: applyLayoutOverrides keeps auto layout unless a node has a saved position
+ok 210 - applyLayoutOverrides keeps auto layout unless a node has a saved position
+  ---
+  duration_ms: 0.155209
+  type: 'test'
+  ...
+# Subtest: push/undo/redo round-trips snapshots
+ok 211 - push/undo/redo round-trips snapshots
+  ---
+  duration_ms: 1.31125
+  type: 'test'
+  ...
+# Subtest: undo/redo on empty stacks return null
+ok 212 - undo/redo on empty stacks return null
+  ---
+  duration_ms: 0.085917
+  type: 'test'
+  ...
+# Subtest: a new push clears the redo stack
+ok 213 - a new push clears the redo stack
+  ---
+  duration_ms: 0.0585
+  type: 'test'
+  ...
+# Subtest: cap drops the oldest snapshot
+ok 214 - cap drops the oldest snapshot
+  ---
+  duration_ms: 0.053625
+  type: 'test'
+  ...
+# Subtest: coalesce keeps the earliest snapshot within the window
+ok 215 - coalesce keeps the earliest snapshot within the window
+  ---
+  duration_ms: 0.113708
+  type: 'test'
+  ...
+# Subtest: coalesce window expires and starts a new entry
+ok 216 - coalesce window expires and starts a new entry
+  ---
+  duration_ms: 0.053083
+  type: 'test'
+  ...
+# Subtest: coalesce only merges consecutive pushes with the same label
+ok 217 - coalesce only merges consecutive pushes with the same label
+  ---
+  duration_ms: 0.049416
+  type: 'test'
+  ...
+# Subtest: reset clears both stacks
+ok 218 - reset clears both stacks
+  ---
+  duration_ms: 0.053417
+  type: 'test'
+  ...
+# Subtest: defaults to zh-CN and resolves known keys
+ok 219 - defaults to zh-CN and resolves known keys
+  ---
+  duration_ms: 0.956834
+  type: 'test'
+  ...
+# Subtest: en locale resolves translated keys and falls back to zh-CN for missing ones
+ok 220 - en locale resolves translated keys and falls back to zh-CN for missing ones
+  ---
+  duration_ms: 0.17675
+  type: 'test'
+  ...
+# Subtest: unknown keys return the key itself (fail-visible, not blank)
+ok 221 - unknown keys return the key itself (fail-visible, not blank)
+  ---
+  duration_ms: 0.081333
+  type: 'test'
+  ...
+# Subtest: params interpolate {name} placeholders
+ok 222 - params interpolate {name} placeholders
+  ---
+  duration_ms: 0.184167
+  type: 'test'
+  ...
+# Subtest: unsupported locale falls back to zh-CN
+ok 223 - unsupported locale falls back to zh-CN
+  ---
+  duration_ms: 0.181334
+  type: 'test'
+  ...
+# Subtest: availableLocales lists zh-CN and en
+ok 224 - availableLocales lists zh-CN and en
+  ---
+  duration_ms: 1.7675
+  type: 'test'
+  ...
+# Subtest: applyStaticTranslations fills textContent, innerHTML and attributes
+ok 225 - applyStaticTranslations fills textContent, innerHTML and attributes
+  ---
+  duration_ms: 6.482208
+  type: 'test'
+  ...
+# Subtest: applyStaticTranslations re-renders the same nodes after a locale switch
+ok 226 - applyStaticTranslations re-renders the same nodes after a locale switch
+  ---
+  duration_ms: 0.108416
+  type: 'test'
+  ...
+# Subtest: applyStaticTranslations tolerates a missing root
+ok 227 - applyStaticTranslations tolerates a missing root
+  ---
+  duration_ms: 0.047292
+  type: 'test'
+  ...
+# Subtest: subscribeLocale fires only on actual changes and can unsubscribe
+ok 228 - subscribeLocale fires only on actual changes and can unsubscribe
+  ---
+  duration_ms: 0.078792
+  type: 'test'
+  ...
+# Subtest: a throwing subscriber does not block the others
+ok 229 - a throwing subscriber does not block the others
+  ---
+  duration_ms: 0.116959
+  type: 'test'
+  ...
+# Subtest: tEnum resolves known values and falls back to a readable one
+ok 230 - tEnum resolves known values and falls back to a readable one
+  ---
+  duration_ms: 0.063
+  type: 'test'
+  ...
+# Subtest: renders redacted structured diffs and evaluation deltas
+ok 231 - renders redacted structured diffs and evaluation deltas
+  ---
+  duration_ms: 5.86775
+  type: 'test'
+  ...
+# Subtest: maps approve reject evaluate and rollback to durable commands
+ok 232 - maps approve reject evaluate and rollback to durable commands
+  ---
+  duration_ms: 1.064334
+  type: 'test'
+  ...
+# Subtest: renders shadow control comparison and blocks approval below sample gate
+ok 233 - renders shadow control comparison and blocks approval below sample gate
+  ---
+  duration_ms: 0.135125
+  type: 'test'
+  ...
+# Subtest: failed structural evaluation exposes reasons and blocks approval
+ok 234 - failed structural evaluation exposes reasons and blocks approval
+  ---
+  duration_ms: 0.0775
+  type: 'test'
+  ...
+# Subtest: inspector applies nested policies, captures drafts, and undo/redo restores exact source and selection
+ok 235 - inspector applies nested policies, captures drafts, and undo/redo restores exact source and selection
+  ---
+  duration_ms: 80.756583
+  type: 'test'
+  ...
+# Subtest: invalid values and stale inspector forms cannot change the buffer or create history
+ok 236 - invalid values and stale inspector forms cannot change the buffer or create history
+  ---
+  duration_ms: 0.58025
+  type: 'test'
+  ...
+# Subtest: late schema results cannot overwrite a newly selected node
+ok 237 - late schema results cannot overwrite a newly selected node
+  ---
+  duration_ms: 0.493042
+  type: 'test'
+  ...
+# Subtest: failed schema requests keep applying disabled and retain existing action parameters
+ok 238 - failed schema requests keep applying disabled and retain existing action parameters
+  ---
+  duration_ms: 0.304125
+  type: 'test'
+  ...
+# Subtest: action changes wait for their own schema and do not carry incompatible parameters
+ok 239 - action changes wait for their own schema and do not carry incompatible parameters
+  ---
+  duration_ms: 8.276416
+  type: 'test'
+  ...
+# Subtest: typed action parameters keep template expressions through policy edits
+ok 240 - typed action parameters keep template expressions through policy edits
+  ---
+  duration_ms: 5.471625
+  type: 'test'
+  ...
+# Subtest: ordinary node selection clears hidden multi-selection and repeated selection keeps form drafts
+ok 241 - ordinary node selection clears hidden multi-selection and repeated selection keeps form drafts
+  ---
+  duration_ms: 0.654459
+  type: 'test'
+  ...
+# Subtest: rename applies source references, layouts, group routes and breakpoints atomically with undo
+ok 242 - rename applies source references, layouts, group routes and breakpoints atomically with undo
+  ---
+  duration_ms: 7.466333
+  type: 'test'
+  ...
+# Subtest: usage display distinguishes unknown totals, lower bounds and measured zero
+ok 243 - usage display distinguishes unknown totals, lower bounds and measured zero
+  ---
+  duration_ms: 1.284667
+  type: 'test'
+  ...
+# Subtest: billing resolution preserves revision and requires final totals above the known lower bound
+ok 244 - billing resolution preserves revision and requires final totals above the known lower bound
+  ---
+  duration_ms: 1.136792
+  type: 'test'
+  ...
+# Subtest: usage values and reviewer names cannot inject markup
+ok 245 - usage values and reviewer names cannot inject markup
+  ---
+  duration_ms: 0.231458
+  type: 'test'
+  ...
+# Subtest: renders durable job state and controls
+ok 246 - renders durable job state and controls
+  ---
+  duration_ms: 0.590083
+  type: 'test'
+  ...
+# Subtest: queued cron jobs show the next local fire time with timezone
+ok 247 - queued cron jobs show the next local fire time with timezone
+  ---
+  duration_ms: 75.746459
+  type: 'test'
+  ...
+# Subtest: maps job controls to backend commands
+ok 248 - maps job controls to backend commands
+  ---
+  duration_ms: 0.546375
+  type: 'test'
+  ...
+# Subtest: the next occurrence is displayed in the schedule timezone
+ok 249 - the next occurrence is displayed in the schedule timezone
+  ---
+  duration_ms: 0.219083
+  type: 'test'
+  ...
+# Subtest: waiting approvals and unknown results expose review without unsafe resume
+ok 250 - waiting approvals and unknown results expose review without unsafe resume
+  ---
+  duration_ms: 0.09425
+  type: 'test'
+  ...
+# Subtest: job approval review restores pending requests from durable events
+ok 251 - job approval review restores pending requests from durable events
+  ---
+  duration_ms: 0.547042
+  type: 'test'
+  ...
+# Subtest: a recurring job can open its previous result after the next occurrence is queued
+ok 252 - a recurring job can open its previous result after the next occurrence is queued
+  ---
+  duration_ms: 0.168917
+  type: 'test'
+  ...
+# Subtest: unknown retry requires explicit confirmation and completed output must parse
+ok 253 - unknown retry requires explicit confirmation and completed output must parse
+  ---
+  duration_ms: 0.242875
+  type: 'test'
+  ...
+# Subtest: review refresh keeps typed verification output and ignores a closed request
+ok 254 - review refresh keeps typed verification output and ignores a closed request
+  ---
+  duration_ms: 0.238
+  type: 'test'
+  ...
+# Subtest: old review fetch and operation cannot overwrite a newly selected job
+ok 255 - old review fetch and operation cannot overwrite a newly selected job
+  ---
+  duration_ms: 7.948458
+  type: 'test'
+  ...
+# Subtest: automatic refresh cannot replace a pending selection with the previous job
+ok 256 - automatic refresh cannot replace a pending selection with the previous job
+  ---
+  duration_ms: 0.102208
+  type: 'test'
+  ...
+# Subtest: flow scheduling preserves timezone, inputs and retry settings
+ok 257 - flow scheduling preserves timezone, inputs and retry settings
+  ---
+  duration_ms: 17.040584
+  type: 'test'
+  ...
+# Subtest: invalid inputs, dates, timezones and retry budgets fail before IPC
+ok 258 - invalid inputs, dates, timezones and retry budgets fail before IPC
+  ---
+  duration_ms: 0.507792
+  type: 'test'
+  ...
+# Subtest: editing roundtrips stored schedule and only exposes untouched occurrences
+ok 259 - editing roundtrips stored schedule and only exposes untouched occurrences
+  ---
+  duration_ms: 0.382333
+  type: 'test'
+  ...
+# Subtest: an unchanged one-shot edit preserves its original seconds and milliseconds
+ok 260 - an unchanged one-shot edit preserves its original seconds and milliseconds
+  ---
+  duration_ms: 0.132208
+  type: 'test'
+  ...
+# Subtest: an unchanged one-shot edit preserves the second occurrence of a DST fallback
+ok 261 - an unchanged one-shot edit preserves the second occurrence of a DST fallback
+  ---
+  duration_ms: 75.268041
+  type: 'test'
+  ...
+# Subtest: rapid scheduling clicks share one pending save and open only one dialog
+ok 262 - rapid scheduling clicks share one pending save and open only one dialog
+  ---
+  duration_ms: 31.874833
+  type: 'test'
+  ...
+# Subtest: a rejected initial save releases the opening lock for a later attempt
+ok 263 - a rejected initial save releases the opening lock for a later attempt
+  ---
+  duration_ms: 0.32675
+  type: 'test'
+  ...
+# Subtest: switching flows while the initial save is pending cannot schedule the unsaved new target
+ok 264 - switching flows while the initial save is pending cannot schedule the unsaved new target
+  ---
+  duration_ms: 0.162334
+  type: 'test'
+  ...
+# Subtest: new same-file edits made during the initial save stop scheduling until saved
+ok 265 - new same-file edits made during the initial save stop scheduling until saved
+  ---
+  duration_ms: 0.24525
+  type: 'test'
+  ...
+# Subtest: schedule submission freezes the captured form, blocks duplicate submit and cannot close mid-save
+ok 266 - schedule submission freezes the captured form, blocks duplicate submit and cannot close mid-save
+  ---
+  duration_ms: 0.478666
+  type: 'test'
+  ...
+# Subtest: renders secret inputs without exposing imported values
+ok 267 - renders secret inputs without exposing imported values
+  ---
+  duration_ms: 2.152
+  type: 'test'
+  ...
+# Subtest: builds selected server and vault override request
+ok 268 - builds selected server and vault override request
+  ---
+  duration_ms: 0.91225
+  type: 'test'
+  ...
+# Subtest: renders OAuth health circuit and schema drift governance
+ok 269 - renders OAuth health circuit and schema drift governance
+  ---
+  duration_ms: 0.298583
+  type: 'test'
+  ...
+# Subtest: maps MCP OAuth reconnect and schema approval actions
+ok 270 - maps MCP OAuth reconnect and schema approval actions
+  ---
+  duration_ms: 0.262125
+  type: 'test'
+  ...
+# Subtest: renders MCP tool inputs from JSON Schema without leaking defaults
+ok 271 - renders MCP tool inputs from JSON Schema without leaking defaults
+  ---
+  duration_ms: 0.434541
+  type: 'test'
+  ...
+# Subtest: collects typed MCP tool arguments
+ok 272 - collects typed MCP tool arguments
+  ---
+  duration_ms: 0.281542
+  type: 'test'
+  ...
+# Subtest: virtualizes one thousand nodes while preserving the active lane
+ok 273 - virtualizes one thousand nodes while preserving the active lane
+  ---
+  duration_ms: 3.920833
+  type: 'test'
+  ...
+# Subtest: renders minimap zoom controls and keyboard navigable nodes
+ok 274 - renders minimap zoom controls and keyboard navigable nodes
+  ---
+  duration_ms: 2.685208
+  type: 'test'
+  ...
+# Subtest: summarizes serial and parallel execution accessibly
+ok 275 - summarizes serial and parallel execution accessibly
+  ---
+  duration_ms: 0.07525
+  type: 'test'
+  ...
+# Subtest: renders topology and detail without leaking secret-like fields
+ok 276 - renders topology and detail without leaking secret-like fields
+  ---
+  duration_ms: 1.635084
+  type: 'test'
+  ...
+# Subtest: escapes untrusted labels and renders metrics
+ok 277 - escapes untrusted labels and renders metrics
+  ---
+  duration_ms: 0.28525
+  type: 'test'
+  ...
+# Subtest: mission control CSS honors reduced motion
+ok 278 - mission control CSS honors reduced motion
+  ---
+  duration_ms: 0.733541
+  type: 'test'
+  ...
+# Subtest: renders selectable Agent run history
+ok 279 - renders selectable Agent run history
+  ---
+  duration_ms: 0.116709
+  type: 'test'
+  ...
+# Subtest: renders recent voice command history with ok/error states
+ok 280 - renders recent voice command history with ok/error states
+  ---
+  duration_ms: 9.062541
+  type: 'test'
+  ...
+# Subtest: clicking a node after a live update uses the current projection
+ok 281 - clicking a node after a live update uses the current projection
+  ---
+  duration_ms: 1.938417
+  type: 'test'
+  ...
+# Subtest: history keeps an explicit follow-latest option even when no runs exist
+ok 282 - history keeps an explicit follow-latest option even when no runs exist
+  ---
+  duration_ms: 0.199833
+  type: 'test'
+  ...
+# Subtest: programmatic selection opens an exact run missing from recent history
+ok 283 - programmatic selection opens an exact run missing from recent history
+  ---
+  duration_ms: 2.78275
+  type: 'test'
+  ...
+# Subtest: rapid capsule navigation keeps the last requested run when responses arrive late
+ok 284 - rapid capsule navigation keeps the last requested run when responses arrive late
+  ---
+  duration_ms: 5.014125
+  type: 'test'
+  ...
+# Subtest: repeated programmatic selection of one run discards earlier snapshots
+ok 285 - repeated programmatic selection of one run discards earlier snapshots
+  ---
+  duration_ms: 0.829417
+  type: 'test'
+  ...
+# Subtest: one native subscription keeps a selected companion run live after another run becomes latest
+ok 286 - one native subscription keeps a selected companion run live after another run becomes latest
+  ---
+  duration_ms: 2.924583
+  type: 'test'
+  ...
+# Subtest: selected-run restoration buffers live events and ignores late gap replies after switching
+ok 287 - selected-run restoration buffers live events and ignores late gap replies after switching
+  ---
+  duration_ms: 1.471458
+  type: 'test'
+  ...
+# Subtest: selected-run gap errors are visible and a later event can recover in order
+ok 288 - selected-run gap errors are visible and a later event can recover in order
+  ---
+  duration_ms: 0.967792
+  type: 'test'
+  ...
+# Subtest: a pinned history run retains live updates and returning to latest renders immediately
+ok 289 - a pinned history run retains live updates and returning to latest renders immediately
+  ---
+  duration_ms: 0.894542
+  type: 'test'
+  ...
+# Subtest: out-of-order history responses cannot replace a newer selection or follow-latest
+ok 290 - out-of-order history responses cannot replace a newer selection or follow-latest
+  ---
+  duration_ms: 2.6305
+  type: 'test'
+  ...
+# Subtest: live progress cannot move backward while a selected live history request resolves
+ok 291 - live progress cannot move backward while a selected live history request resolves
+  ---
+  duration_ms: 0.731709
+  type: 'test'
+  ...
+# Subtest: a fresher history snapshot of the latest run survives returning to live
+ok 292 - a fresher history snapshot of the latest run survives returning to live
+  ---
+  duration_ms: 0.2675
+  type: 'test'
+  ...
+# Subtest: a lagging live event switches latest to its fresher cached history run
+ok 293 - a lagging live event switches latest to its fresher cached history run
+  ---
+  duration_ms: 0.198042
+  type: 'test'
+  ...
+# Subtest: new runs and terminal transitions coalesce history refresh and preserve a missing pinned option
+ok 294 - new runs and terminal transitions coalesce history refresh and preserve a missing pinned option
+  ---
+  duration_ms: 1.072834
+  type: 'test'
+  ...
+# Subtest: history IPC failures are visible without preventing a return to live
+ok 295 - history IPC failures are visible without preventing a return to live
+  ---
+  duration_ms: 0.606916
+  type: 'test'
+  ...
+# Subtest: resolved permissions and terminal runs do not leave actionable confirmation cards
+ok 296 - resolved permissions and terminal runs do not leave actionable confirmation cards
+  ---
+  duration_ms: 123.038
+  type: 'test'
+  ...
+# Subtest: failed run controls restore the button and show the command error
+ok 297 - failed run controls restore the button and show the command error
+  ---
+  duration_ms: 0.310708
+  type: 'test'
+  ...
+# Subtest: a command error remains visible when progress rerenders the detail during IPC
+ok 298 - a command error remains visible when progress rerenders the detail during IPC
+  ---
+  duration_ms: 0.182292
+  type: 'test'
+  ...
+# Subtest: a step with no control metadata has no footer
+ok 299 - a step with no control metadata has no footer
+  ---
+  duration_ms: 1.70225
+  type: 'test'
+  ...
+# Subtest: retry policy is badged with its attempt count
+ok 300 - retry policy is badged with its attempt count
+  ---
+  duration_ms: 0.348625
+  type: 'test'
+  ...
+# Subtest: retry defaults to one attempt when times is absent
+ok 301 - retry defaults to one attempt when times is absent
+  ---
+  duration_ms: 0.1405
+  type: 'test'
+  ...
+# Subtest: an explicit interrupt is not badged
+ok 302 - an explicit interrupt is not badged
+  ---
+  duration_ms: 0.103625
+  type: 'test'
+  ...
+# Subtest: continue mode is badged as ignoring errors
+ok 303 - continue mode is badged as ignoring errors
+  ---
+  duration_ms: 0.301667
+  type: 'test'
+  ...
+# Subtest: retry mode is badged with its retry count
+ok 304 - retry mode is badged with its retry count
+  ---
+  duration_ms: 0.149792
+  type: 'test'
+  ...
+# Subtest: retry mode without an explicit count reads as zero
+ok 305 - retry mode without an explicit count reads as zero
+  ---
+  duration_ms: 0.118958
+  type: 'test'
+  ...
+# Subtest: a step can carry both a retry policy and failure handling
+ok 306 - a step can carry both a retry policy and failure handling
+  ---
+  duration_ms: 0.308375
+  type: 'test'
+  ...
+# Subtest: badge markup escapes values so a mode cannot inject markup
+ok 307 - badge markup escapes values so a mode cannot inject markup
+  ---
+  duration_ms: 0.333292
+  type: 'test'
+  ...
+# Subtest: footer markup wraps badges in the expected container
+ok 308 - footer markup wraps badges in the expected container
+  ---
+  duration_ms: 0.151541
+  type: 'test'
+  ...
+# Subtest: non-object input yields no badges rather than throwing
+ok 309 - non-object input yields no badges rather than throwing
+  ---
+  duration_ms: 0.203916
+  type: 'test'
+  ...
+# Subtest: normalizeHumanValue: input coerces to string, confirm/approve to bool
+ok 310 - normalizeHumanValue: input coerces to string, confirm/approve to bool
+  ---
+  duration_ms: 32.202875
+  type: 'test'
+  ...
+# Subtest: pickRunningRunIds filters running runs with ids
+ok 311 - pickRunningRunIds filters running runs with ids
+  ---
+  duration_ms: 3.660709
+  type: 'test'
+  ...
+# Subtest: formatCountdown clamps negatives and formats minutes
+ok 312 - formatCountdown clamps negatives and formats minutes
+  ---
+  duration_ms: 0.081541
+  type: 'test'
+  ...
+# (node:5280) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: complete OCR files still show unchecked runtime and unverified inference
+ok 313 - complete OCR files still show unchecked runtime and unverified inference
+  ---
+  duration_ms: 1.695
+  type: 'test'
+  ...
+# Subtest: partial files can be redownloaded but cannot be used for an inference test
+ok 314 - partial files can be redownloaded but cannot be used for an inference test
+  ---
+  duration_ms: 0.361125
+  type: 'test'
+  ...
+# Subtest: runtime and inference failures are distinct and untrusted reasons are escaped
+ok 315 - runtime and inference failures are distinct and untrusted reasons are escaped
+  ---
+  duration_ms: 0.259958
+  type: 'test'
+  ...
+# Subtest: verified inference is explicit and unsupported models cannot run a local inference test
+ok 316 - verified inference is explicit and unsupported models cannot run a local inference test
+  ---
+  duration_ms: 0.122708
+  type: 'test'
+  ...
+# Subtest: legacy downloaded flags do not claim verified readiness and an empty list can be refreshed
+ok 317 - legacy downloaded flags do not claim verified readiness and an empty list can be refreshed
+  ---
+  duration_ms: 1.345042
+  type: 'test'
+  ...
+# Subtest: runtime checks use the local IPC contract, preserve edits and prevent duplicate requests
+ok 318 - runtime checks use the local IPC contract, preserve edits and prevent duplicate requests
+  ---
+  duration_ms: 2.096708
+  type: 'test'
+  ...
+# Subtest: inference tests require complete runnable files and surface IPC failures
+ok 319 - inference tests require complete runnable files and surface IPC failures
+  ---
+  duration_ms: 1.135709
+  type: 'test'
+  ...
+# Subtest: a stale list response cannot overwrite newer local inference diagnostics
+ok 320 - a stale list response cannot overwrite newer local inference diagnostics
+  ---
+  duration_ms: 0.324
+  type: 'test'
+  ...
+# Subtest: connection probe uses unsaved fields once and never enables networking or saves the form
+ok 321 - connection probe uses unsaved fields once and never enables networking or saves the form
+  ---
+  duration_ms: 1.464
+  type: 'test'
+  ...
+# Subtest: desktop merge adds exact categories and preserves unrelated source
+ok 322 - desktop merge adds exact categories and preserves unrelated source
+  ---
+  duration_ms: 39.485125
+  type: 'test'
+  ...
+# Subtest: desktop merge supports inline capabilities and steps and avoids duplicate ids
+ok 323 - desktop merge supports inline capabilities and steps and avoids duplicate ids
+  ---
+  duration_ms: 17.485709
+  type: 'test'
+  ...
+# Subtest: desktop merge inserts missing capabilities and handles an empty inline steps list
+ok 324 - desktop merge inserts missing capabilities and handles an empty inline steps list
+  ---
+  duration_ms: 18.627291
+  type: 'test'
+  ...
+# Subtest: desktop merge keeps existing wildcard and does not grant screen or network
+ok 325 - desktop merge keeps existing wildcard and does not grant screen or network
+  ---
+  duration_ms: 0.486
+  type: 'test'
+  ...
+# Subtest: browser-only merge leaves capability formatting intact
+ok 326 - browser-only merge leaves capability formatting intact
+  ---
+  duration_ms: 0.42
+  type: 'test'
+  ...
+# Subtest: JSON previews preserve valid falsy values
+ok 327 - JSON previews preserve valid falsy values
+  ---
+  duration_ms: 0.498125
+  type: 'test'
+  ...
+# Subtest: preview traversal does not visit an entire large result
+ok 328 - preview traversal does not visit an entire large result
+  ---
+  duration_ms: 18.917833
+  type: 'test'
+  ...
+# Subtest: run result identity releases progress/state references and retains exact selected scope
+ok 329 - run result identity releases progress/state references and retains exact selected scope
+  ---
+  duration_ms: 0.836166
+  type: 'test'
+  ...
+# Subtest: instance index retains every row and exact retry while sharing summaries
+ok 330 - instance index retains every row and exact retry while sharing summaries
+  ---
+  duration_ms: 0.454084
+  type: 'test'
+  ...
+# Subtest: instance index isolates source, flow, run, AST, selection scope and replacement rows
+ok 331 - instance index isolates source, flow, run, AST, selection scope and replacement rows
+  ---
+  duration_ms: 0.152708
+  type: 'test'
+  ...
+# Subtest: instance paging reads only its bounded window after the one-time index build
+ok 332 - instance paging reads only its bounded window after the one-time index build
+  ---
+  duration_ms: 342.196625
+  type: 'test'
+  ...
+# Subtest: renders grants revocations and L3 biometric boundary without secrets
+ok 333 - renders grants revocations and L3 biometric boundary without secrets
+  ---
+  duration_ms: 2.389542
+  type: 'test'
+  ...
+# Subtest: maps revoke export and biometric challenge commands
+ok 334 - maps revoke export and biometric challenge commands
+  ---
+  duration_ms: 0.985042
+  type: 'test'
+  ...
+# Subtest: migrates legacy voice shortcut into the shortcut center
+ok 335 - migrates legacy voice shortcut into the shortcut center
+  ---
+  duration_ms: 1.65975
+  type: 'test'
+  ...
+# Subtest: captures desktop accelerator combinations
+ok 336 - captures desktop accelerator combinations
+  ---
+  duration_ms: 0.253083
+  type: 'test'
+  ...
+# Subtest: renders action choices and recording controls
+ok 337 - renders action choices and recording controls
+  ---
+  duration_ms: 0.39425
+  type: 'test'
+  ...
+# Subtest: collectStepIds walks nested step ids
+ok 338 - collectStepIds walks nested step ids
+  ---
+  duration_ms: 3.093125
+  type: 'test'
+  ...
+# Subtest: extractStepBlock returns the dedented block including children
+ok 339 - extractStepBlock returns the dedented block including children
+  ---
+  duration_ms: 0.457417
+  type: 'test'
+  ...
+# Subtest: uniquifyStepIds renames colliding ids (nested too) and rewrites steps.<id> refs inside the block
+ok 340 - uniquifyStepIds renames colliding ids (nested too) and rewrites steps.<id> refs inside the block
+  ---
+  duration_ms: 2.850916
+  type: 'test'
+  ...
+# Subtest: uniquifyStepIds keeps ids untouched when there is no collision
+ok 341 - uniquifyStepIds keeps ids untouched when there is no collision
+  ---
+  duration_ms: 0.483792
+  type: 'test'
+  ...
+# Subtest: uniquifyStepIds sanitizes quoted ids when renaming
+ok 342 - uniquifyStepIds sanitizes quoted ids when renaming
+  ---
+  duration_ms: 73.005709
+  type: 'test'
+  ...
+# Subtest: insertStepBlockAfter inserts a sibling after the target with matching indent
+ok 343 - insertStepBlockAfter inserts a sibling after the target with matching indent
+  ---
+  duration_ms: 0.951375
+  type: 'test'
+  ...
+# Subtest: insertStepBlockAfter after a nested step inserts inside the same child block
+ok 344 - insertStepBlockAfter after a nested step inserts inside the same child block
+  ---
+  duration_ms: 0.377625
+  type: 'test'
+  ...
+# Subtest: insertStepBlocks pastes multiple blocks in order after the target, re-iding collisions
+ok 345 - insertStepBlocks pastes multiple blocks in order after the target, re-iding collisions
+  ---
+  duration_ms: 3.48775
+  type: 'test'
+  ...
+# Subtest: insertStepBlocks with null target appends at the end of top-level steps
+ok 346 - insertStepBlocks with null target appends at the end of top-level steps
+  ---
+  duration_ms: 1.511667
+  type: 'test'
+  ...
+# Subtest: removeStepBlocks deletes top-level and nested steps by id
+ok 347 - removeStepBlocks deletes top-level and nested steps by id
+  ---
+  duration_ms: 0.216417
+  type: 'test'
+  ...
+# Subtest: orderPathKeysByDocument returns ids and keys in walk order
+ok 348 - orderPathKeysByDocument returns ids and keys in walk order
+  ---
+  duration_ms: 0.249583
+  type: 'test'
+  ...
+# Subtest: copying a selection migrates cross-block references once and keeps external references
+ok 349 - copying a selection migrates cross-block references once and keeps external references
+  ---
+  duration_ms: 8.117583
+  type: 'test'
+  ...
+# Subtest: inline and compact list nodes paste into the exact target list
+ok 350 - inline and compact list nodes paste into the exact target list
+  ---
+  duration_ms: 1.595834
+  type: 'test'
+  ...
+# Subtest: pasted ids reserve every selected original id and bracket references migrate
+ok 351 - pasted ids reserve every selected original id and bracket references migrate
+  ---
+  duration_ms: 0.588708
+  type: 'test'
+  ...
+# Subtest: selecting a parent and its child copies only one subtree
+ok 352 - selecting a parent and its child copies only one subtree
+  ---
+  duration_ms: 0.173917
+  type: 'test'
+  ...
+# Subtest: clipboard paste reports the actual inserted steps and a single undo restores source
+ok 353 - clipboard paste reports the actual inserted steps and a single undo restores source
+  ---
+  duration_ms: 150.569625
+  type: 'test'
+  ...
+# Subtest: invalid clipboard content cannot mutate source, add undo history or show success
+ok 354 - invalid clipboard content cannot mutate source, add undo history or show success
+  ---
+  duration_ms: 0.53125
+  type: 'test'
+  ...
+# Subtest: copying an ancestor and its selected child stores one complete subtree
+ok 355 - copying an ancestor and its selected child stores one complete subtree
+  ---
+  duration_ms: 2.416417
+  type: 'test'
+  ...
+# Subtest: renders signed updater configuration and channels
+ok 356 - renders signed updater configuration and channels
+  ---
+  duration_ms: 0.496042
+  type: 'test'
+  ...
+# Subtest: clamps updater download progress
+ok 357 - clamps updater download progress
+  ---
+  duration_ms: 0.471084
+  type: 'test'
+  ...
+# Subtest: renders every voice lifecycle state with accessible controls
+ok 358 - renders every voice lifecycle state with accessible controls
+  ---
+  duration_ms: 1.230334
+  type: 'test'
+  ...
+# Subtest: projects quick command feedback into success and error states
+ok 359 - projects quick command feedback into success and error states
+  ---
+  duration_ms: 0.216083
+  type: 'test'
+  ...
+# Subtest: follow-up window honors persona message with default fallback
+ok 360 - follow-up window honors persona message with default fallback
+  ---
+  duration_ms: 0.061541
+  type: 'test'
+  ...
+# Subtest: projects transcript and agent events into capsule state
+ok 361 - projects transcript and agent events into capsule state
+  ---
+  duration_ms: 0.440792
+  type: 'test'
+  ...
+# Subtest: capsule motion honors reduced motion
+ok 362 - capsule motion honors reduced motion
+  ---
+  duration_ms: 0.832625
+  type: 'test'
+  ...
+# Subtest: capsule is draggable and says how to get it back
+ok 363 - capsule is draggable and says how to get it back
+  ---
+  duration_ms: 0.142667
+  type: 'test'
+  ...
+# Subtest: capsule drag region covers the whole capsule except its buttons
+ok 364 - capsule drag region covers the whole capsule except its buttons
+  ---
+  duration_ms: 1.025625
+  type: 'test'
+  ...
+# Subtest: picks the enabled voice_toggle binding over the legacy shortcut field
+ok 365 - picks the enabled voice_toggle binding over the legacy shortcut field
+  ---
+  duration_ms: 1.813792
+  type: 'test'
+  ...
+# Subtest: formats accelerators per platform
+ok 366 - formats accelerators per platform
+  ---
+  duration_ms: 0.766625
+  type: 'test'
+  ...
+# Subtest: launcher describes text input and marks the displayed shortcut as voice input
+ok 367 - launcher describes text input and marks the displayed shortcut as voice input
+  ---
+  duration_ms: 0.787583
+  type: 'test'
+  ...
+# Subtest: applies launcher state onto the topbar button
+ok 368 - applies launcher state onto the topbar button
+  ---
+  duration_ms: 0.329584
+  type: 'test'
+  ...
+# Subtest: clicking the launcher opens the text panel and follows capsule expansion events
+ok 369 - clicking the launcher opens the text panel and follows capsule expansion events
+  ---
+  duration_ms: 20.95625
+  type: 'test'
+  ...
+# Subtest: text launcher works with voice idle and enabled=false
+ok 370 - text launcher works with voice idle and enabled=false
+  ---
+  duration_ms: 26.544916
+  type: 'test'
+  ...
+# Subtest: text launcher works with voice error and enabled=true
+ok 371 - text launcher works with voice error and enabled=true
+  ---
+  duration_ms: 0.207459
+  type: 'test'
+  ...
+# Subtest: text launcher works with voice muted and enabled=false
+ok 372 - text launcher works with voice muted and enabled=false
+  ---
+  duration_ms: 0.199459
+  type: 'test'
+  ...
+# Subtest: failed status reads leave the text launcher usable without voice commands
+ok 373 - failed status reads leave the text launcher usable without voice commands
+  ---
+  duration_ms: 0.223583
+  type: 'test'
+  ...
+# Subtest: launcher reports an opening failure with task-assistant context
+ok 374 - launcher reports an opening failure with task-assistant context
+  ---
+  duration_ms: 0.206791
+  type: 'test'
+  ...
+# Subtest: launcher suppresses repeated clicks and stale status snapshots
+ok 375 - launcher suppresses repeated clicks and stale status snapshots
+  ---
+  duration_ms: 0.16775
+  type: 'test'
+  ...
+# Subtest: pagehide disposes the launcher and releases a late listener subscription once
+ok 376 - pagehide disposes the launcher and releases a late listener subscription once
+  ---
+  duration_ms: 0.115625
+  type: 'test'
+  ...
+# Subtest: launcher text follows locale updates until disposed
+ok 377 - launcher text follows locale updates until disposed
+  ---
+  duration_ms: 0.166916
+  type: 'test'
+  ...
+# Subtest: renders privacy-first voice defaults and model health
+ok 378 - renders privacy-first voice defaults and model health
+  ---
+  duration_ms: 2.283875
+  type: 'test'
+  ...
+# Subtest: renders local lumo voice pack selector and quick command editor
+ok 379 - renders local lumo voice pack selector and quick command editor
+  ---
+  duration_ms: 0.383959
+  type: 'test'
+  ...
+# Subtest: serializes settings without inventing audio retention
+ok 380 - serializes settings without inventing audio retention
+  ---
+  duration_ms: 0.581333
+  type: 'test'
+  ...
+# Subtest: normalizes nested backend status and separately loaded models and devices
+ok 381 - normalizes nested backend status and separately loaded models and devices
+  ---
+  duration_ms: 0.179875
+  type: 'test'
+  ...
+# Subtest: collects quick command rows from editor DOM
+ok 382 - collects quick command rows from editor DOM
+  ---
+  duration_ms: 0.20825
+  type: 'test'
+  ...
+# Subtest: exports and merges quick commands with imported phrases winning
+ok 383 - exports and merges quick commands with imported phrases winning
+  ---
+  duration_ms: 0.785166
+  type: 'test'
+  ...
+# Subtest: voice settings lead with the three ways to summon the capsule
+ok 384 - voice settings lead with the three ways to summon the capsule
+  ---
+  duration_ms: 0.099958
+  type: 'test'
+  ...
+# Subtest: summon guide renders the bound accelerator per platform
+ok 385 - summon guide renders the bound accelerator per platform
+  ---
+  duration_ms: 9.866791
+  type: 'test'
+  ...
+# Subtest: parseYaml preserves control.parallel branches as nested step lists
+ok 386 - parseYaml preserves control.parallel branches as nested step lists
+  ---
+  duration_ms: 2.033792
+  type: 'test'
+  ...
+# Subtest: walkSteps, findStepByPath, and stepIdChain understand branch paths
+ok 387 - walkSteps, findStepByPath, and stepIdChain understand branch paths
+  ---
+  duration_ms: 2.436042
+  type: 'test'
+  ...
+# Subtest: emitStep round-trips a continue fallback with its default output
+ok 388 - emitStep round-trips a continue fallback with its default output
+  ---
+  duration_ms: 0.522875
+  type: 'test'
+  ...
+# Subtest: emitStep round-trips retry mode with its count and interval
+ok 389 - emitStep round-trips retry mode with its count and interval
+  ---
+  duration_ms: 0.172042
+  type: 'test'
+  ...
+# Subtest: emitStep omits an on_error block that changes nothing
+ok 390 - emitStep omits an on_error block that changes nothing
+  ---
+  duration_ms: 1.118833
+  type: 'test'
+  ...
+# Subtest: emitStep keeps an explicit default mode when it carries an output
+ok 391 - emitStep keeps an explicit default mode when it carries an output
+  ---
+  duration_ms: 0.2235
+  type: 'test'
+  ...
+# Subtest: emitStep keeps both a retry policy and failure handling
+ok 392 - emitStep keeps both a retry policy and failure handling
+  ---
+  duration_ms: 0.183292
+  type: 'test'
+  ...
+# Subtest: emitStep writes branches that parse back to the same branch shape
+ok 393 - emitStep writes branches that parse back to the same branch shape
+  ---
+  duration_ms: 0.262458
+  type: 'test'
+  ...
+# Subtest: atomic rename migrates templates, bare predicates and outputs without touching literal lookups
+ok 394 - atomic rename migrates templates, bare predicates and outputs without touching literal lookups
+  ---
+  duration_ms: 2.289625
+  type: 'test'
+  ...
+# Subtest: static reference edits ignore quoted expression literals and similarly named identifiers
+ok 395 - static reference edits ignore quoted expression literals and similarly named identifiers
+  ---
+  duration_ms: 0.06275
+  type: 'test'
+  ...
+# Subtest: rename rejects ambiguous ids and recursive YAML without changing a source buffer
+ok 396 - rename rejects ambiguous ids and recursive YAML without changing a source buffer
+  ---
+  duration_ms: 0.310375
+  type: 'test'
+  ...
+1..396
+# tests 396
+# suites 0
+# pass 396
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6210.82025
+# start of coverage report
+# ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# file                             | line % | branch % | funcs % | uncovered lines
+# ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# src                              |        |          |         | 
+#  js                              |        |          |         | 
+#   acquisition.js                 |  32.26 |    71.93 |   75.61 | 21-22 86-88 113-118 140-144 147-403
+#   agent-confirmation.js          | 100.00 |    81.08 |   72.73 | 
+#   agent-events.js                | 100.00 |    87.37 |  100.00 | 
+#   agent-feedback.js              |  96.55 |    80.00 |  100.00 | 20
+#   api.js                         |  51.85 |    50.00 |  100.00 | 13 15-26
+#   app-events.js                  | 100.00 |    93.10 |   94.44 | 
+#   bind-once.js                   | 100.00 |   100.00 |  100.00 | 
+#   capabilities.js                |  14.67 |   100.00 |    0.00 | 12-75
+#   capability-hub.js              |  25.10 |    43.64 |   78.95 | 61-63 67-251
+#   constants.js                   |  98.28 |    50.85 |  100.00 | 357-361 363-364
+#   debug.js                       |  83.20 |    35.00 |   54.55 | 25-30 58-60 74-75 78-79 82-87 95-96
+#   diff.js                        |  91.94 |    77.78 |  100.00 | 45-47 51-52
+#   dom.js                         |  92.16 |    90.48 |   90.00 | 21-22 45-46
+#   editor-drafts.js               |  70.69 |    85.37 |   73.68 | 54-56 59-62 74-81 90 99-116
+#   editor                         |        |          |         | 
+#    advanced-fields.js            | 100.00 |    94.32 |   92.86 | 
+#    ai-drawer.js                  |  15.12 |   100.00 |    0.00 | 14-86
+#    code.js                       | 100.00 |    66.67 |  100.00 | 
+#    graph-connect-ui.js           |  27.42 |   100.00 |    0.00 | 15-18 20-32 35-62
+#    graph-connections.js          |  97.48 |    92.04 |  100.00 | 49-51
+#    graph-editing.js              |  92.00 |    78.16 |  100.00 | 46 66-67 127-134 139
+#    graph-interactions.js         |  55.02 |    31.65 |   27.66 | 35-49 52-57 60-67 70 82-85 94 97-102 119-122 127-132 149-150 152-162 177-189 193-196 199-214 219-222 230-233 236-238 241-244
+#    graph-layout-store.js         | 100.00 |    85.29 |   80.00 | 
+#    graph-markup.js               |  66.67 |    43.75 |   30.00 | 6-11 21-23 30-34 36-37
+#    graph-model.js                | 100.00 |    96.97 |  100.00 | 
+#    graph-navigation.js           |  70.17 |    51.43 |   25.81 | 15-16 49-58 76-78 103-104 116-117 124-126 131-139 146-150 155-163 169-172 175-179
+#    graph-palette.js              |  25.00 |   100.00 |    0.00 | 12-15 18-28 31-60
+#    graph-presentation.js         | 100.00 |    93.13 |  100.00 | 
+#    graph-run-state.js            |  98.22 |    89.15 |   94.74 | 66-68
+#    graph-sequence.js             | 100.00 |    89.76 |  100.00 | 
+#    graph-types.js                |  97.06 |    82.08 |   76.19 | 49-51 56
+#    graph-viewport.js             | 100.00 |    71.43 |  100.00 | 
+#    graph.js                      |  92.37 |    67.80 |   68.42 | 30-31 112-114 117-119 189-195 242-245
+#    history-core.js               | 100.00 |   100.00 |  100.00 | 
+#    history.js                    | 100.00 |    89.47 |  100.00 | 
+#    inspector.js                  |  86.89 |    73.68 |   69.23 | 48-50 60-66 127-134 174-177 195-199
+#    mutations.js                  |  38.00 |    40.74 |   33.33 | 34-40 43-55 58-73 76-91 94-99 102-111 116-126 130-131 145-147 157-158 163-165 181-193 195-222 224-237 239-244 246-250
+#    node-badges.js                | 100.00 |    91.67 |  100.00 | 
+#    render.js                     | 100.00 |    66.67 |  100.00 | 
+#    schema.js                     |  53.64 |    64.10 |   50.00 | 32 34-35 42-51 58-59 73-89 92-110
+#    step-identity.js              |  98.00 |    83.33 |  100.00 | 38
+#    steps.js                      |  11.47 |   100.00 |    0.00 | 24-69 72-89 91-121 123-245 249-252 254-258 260-266 268-279 282-289 292-296 298-301 303-340
+#    tree.js                       |  14.52 |   100.00 |    0.00 | 9-14 16-62
+#   elements.js                    |  15.49 |   100.00 |    0.00 | 35-38 41-58 61-62 65-69 72-73 76-80 83-89 92-97 100-114 117-134 137-147 150-159 161-187 189-206 208-225 227-241 243-253 255-262 264-272 274-297 299-340 342-362 364-376 378-399 401-418 420-437 439-450 452-459 461-468 470-474 476-479 481-483 485-487 489-492 494-496 498-512 514-523
+#   features.js                    |  25.71 |   100.00 |    0.00 | 8-9 12-35
+#   flows.js                       |  57.92 |    67.05 |   41.94 | 21-32 37-39 59-60 64-91 94-104 107-111 114-120 122-127 129-136 138-145 147-152 160-201 215-217 224-225 245-253 288-303 311-315 340-341 347-349
+#   i18n.js                        |  99.10 |    81.58 |   90.91 | 361-362 390-391
+#   improvements.js                | 100.00 |    80.00 |   91.67 | 
+#   invocation-usage.js            |  46.25 |    84.62 |   85.71 | 36-78
+#   job-manager.js                 | 100.00 |    72.92 |   95.45 | 
+#   job-scheduler.js               | 100.00 |    88.57 |  100.00 | 
+#   mcp-manager.js                 | 100.00 |    58.82 |  100.00 | 
+#   mission-control.js             |  93.92 |    81.36 |   90.74 | 76-78 251-255 257-260 286-291
+#   prompt-utils.js                | 100.00 |    92.31 |  100.00 | 
+#   providers.js                   |  47.99 |    68.22 |   57.14 | 20-22 24-26 66-115 119-139 141-204 295-304 307 310 313 316-323 327-371 393-408 411-415 425-428 441
+#   recorder.js                    |  43.70 |    69.47 |   60.00 | 22-24 26-58 60-68 70 72-78 80-89 91-94 96-146 149-159 162-170 173-183 190-225 227-259 261-284 286-329 365-371 464-466 522-528 530-540 542-553 557-563 565-572 574-577 584-586 594 631-643
+#   result-preview.js              | 100.00 |    85.71 |  100.00 | 
+#   run-instances.js               | 100.00 |    88.24 |  100.00 | 
+#   runs.js                        |  83.21 |    72.60 |   75.82 | 63-65 86-87 156-158 171-211 277-278 305-306 319-321 326-338 375 422-438 459-468 495-515 542-544 633 727-730 733-736 739-740 750-751 827-833
+#   security-center.js             | 100.00 |    59.09 |   88.89 | 
+#   settings.js                    |  25.00 |   100.00 |    0.00 | 14-21 24-60
+#   shortcut-center.js             |  46.84 |    66.67 |   77.78 | 36-42 45-79
+#   state.js                       |  99.48 |    55.56 |  100.00 | 17
+#   update-center.js               |  40.00 |    46.15 |   75.00 | 13-30
+#   vendor                         |        |          |         | 
+#    js-yaml.mjs                   |  73.22 |    73.17 |   72.28 | 31-32 34-37 39-47 82 100-102 104-106 146-148 192 195 239-240 282-283 292-293 302-303 337 343 346 349-350 380 383-384 395-396 398-399 452-455 477 480 486-487 508-509 512-518 521-539 589-605 608-609 636-647 649-672 674-705 724-739 741-742 755-766 768-777 790-796 798-799 840-841 855-859 861-865 894-896 899-903 954-959 963-964 966-975 977-984 999-1008 1011-1020 1023-1036 1050-1059 1062-1067 1072-1080 1083-1087 1096-1099 1133-1136 1140-1142 1155-1157 1187-1191 1197-1199 1214-1216 1219-1221 1227 1263-1265 1271 1316-1321 1367 1369-1372 1376-1382 1399-1401 1405-1412 1433-1435 1483-1485 1489-1502 1515-1517 1538-1541 1570-1601 1603-1613 1640-1654 1691-1692 1730-1746 1763-1765 1767-1785 1789-1790 1797-1802 1815-1817 1820-1822 1827-1834 1839 1914-1924 1927-1941 1975-1976 2017-2019 2099-2117 2119-2140 2142-2153 2221 2290-2293 2295-2300 2316 2334 2345
+#   views.js                       |  61.84 |    66.67 |   44.44 | 26-52 74-75
+#   voice-capsule.js               |  94.92 |    76.52 |   91.89 | 57-58 174-175 197-199 211-213 254-256
+#   voice-launcher.js              | 100.00 |    86.79 |   90.91 | 
+#   voice-settings.js              |  60.80 |    85.71 |   93.10 | 108-176
+#   voice-shortcut.js              | 100.00 |    89.66 |  100.00 | 
+#   yaml.js                        |  78.99 |    86.76 |   86.90 | 12-43 46-64 226 272-273 305-309 312-316 320-365 368-391 473-477 513-515 531-533 535-538 540-542 557 569 698-701
+# test                             |        |          |         | 
+#  acquisition.test.js             | 100.00 |   100.00 |  100.00 | 
+#  advanced-fields.test.js         | 100.00 |   100.00 |  100.00 | 
+#  agent-confirmation.test.js      | 100.00 |   100.00 |   83.33 | 
+#  agent-events.test.js            | 100.00 |   100.00 |  100.00 | 
+#  agent-feedback.test.js          | 100.00 |   100.00 |  100.00 | 
+#  agent-live-events.test.js       | 100.00 |   100.00 |   88.46 | 
+#  app-events.test.js              | 100.00 |   100.00 |   83.33 | 
+#  bind-once.test.js               | 100.00 |   100.00 |   78.57 | 
+#  capability-hub.test.js          | 100.00 |   100.00 |  100.00 | 
+#  companion-controller.test.js    | 100.00 |    95.24 |   96.55 | 
+#  constants.test.js               | 100.00 |   100.00 |  100.00 | 
+#  diff.test.js                    | 100.00 |   100.00 |  100.00 | 
+#  editor-drafts.test.js           | 100.00 |   100.00 |   87.88 | 
+#  flow-execution.test.js          |  98.37 |    93.55 |   96.52 | 141-143 292-295 323 352 370 405 427
+#  graph-connections.test.js       | 100.00 |   100.00 |  100.00 | 
+#  graph-editing.test.js           | 100.00 |   100.00 |  100.00 | 
+#  graph-flow-isolation.test.js    | 100.00 |    91.89 |   88.89 | 
+#  graph-history.test.js           | 100.00 |   100.00 |   89.47 | 
+#  graph-layout-store.test.js      |  98.39 |    94.44 |   91.67 | 11
+#  graph-model.test.js             | 100.00 |   100.00 |  100.00 | 
+#  graph-presentation.test.js      | 100.00 |   100.00 |  100.00 | 
+#  graph-run-state.test.js         | 100.00 |   100.00 |   81.82 | 
+#  graph-save-as.test.js           |  99.07 |    97.37 |   91.30 | 46
+#  graph-sequence.test.js          | 100.00 |   100.00 |  100.00 | 
+#  graph-types.test.js             | 100.00 |   100.00 |  100.00 | 
+#  graph-view-save.test.js         |  99.08 |    88.00 |   89.47 | 16
+#  graph.test.js                   | 100.00 |   100.00 |  100.00 | 
+#  history-core.test.js            | 100.00 |   100.00 |  100.00 | 
+#  i18n.test.js                    | 100.00 |   100.00 |  100.00 | 
+#  improvements.test.js            | 100.00 |   100.00 |  100.00 | 
+#  inspector.test.js               | 100.00 |    94.44 |   92.00 | 
+#  invocation-usage.test.js        | 100.00 |   100.00 |  100.00 | 
+#  job-manager.test.js             | 100.00 |   100.00 |   92.86 | 
+#  job-scheduler.test.js           | 100.00 |    97.92 |   89.80 | 
+#  mcp-manager.test.js             | 100.00 |   100.00 |  100.00 | 
+#  mission-control-scale.test.js   | 100.00 |   100.00 |  100.00 | 
+#  mission-control.test.js         |  99.78 |    99.22 |   97.56 | 377
+#  node-badges.test.js             | 100.00 |   100.00 |  100.00 | 
+#  prompt-utils.test.js            | 100.00 |   100.00 |  100.00 | 
+#  providers-ocr.test.js           | 100.00 |   100.00 |   96.97 | 
+#  recorder-merge.test.js          | 100.00 |   100.00 |   87.50 | 
+#  result-preview.test.js          | 100.00 |   100.00 |  100.00 | 
+#  run-instances.test.js           | 100.00 |   100.00 |  100.00 | 
+#  security-center.test.js         | 100.00 |   100.00 |  100.00 | 
+#  shortcut-center.test.js         | 100.00 |   100.00 |  100.00 | 
+#  step-clipboard.test.js          | 100.00 |    96.00 |  100.00 | 
+#  step-mutations.test.js          | 100.00 |    90.00 |   89.47 | 
+#  update-center.test.js           | 100.00 |   100.00 |  100.00 | 
+#  voice-capsule.test.js           | 100.00 |   100.00 |  100.00 | 
+#  voice-launcher.test.js          | 100.00 |    98.00 |   97.44 | 
+#  voice-settings.test.js          | 100.00 |    93.75 |  100.00 | 
+#  yaml.test.js                    | 100.00 |   100.00 |  100.00 | 
+# ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# all files                        |  79.56 |    81.91 |   82.94 | 
+# ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# end of coverage report

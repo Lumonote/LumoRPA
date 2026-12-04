@@ -1,0 +1,50 @@
+[
+  {
+    "file": "crates/lumo-recorder/src/desktop/platform/linux_capture.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/acceptance_errors.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/desktop-e2e.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/linux-recorder-e2e.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/ocr-acceptance.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/publish-release.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/release-manifest.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/secure-transfer-e2e.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/test_acceptance_errors.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/test_linux_recorder.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/test_ocr_acceptance.py",
+    "passed": true
+  },
+  {
+    "file": "scripts/test_release_delivery.py",
+    "passed": true
+  }
+]

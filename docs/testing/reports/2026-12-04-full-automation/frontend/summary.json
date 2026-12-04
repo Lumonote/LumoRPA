@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-04",
+  "git_commit": "f5bc26d4e37b9d81de1267ad9e697d228bf5b32a",
+  "node": "v22.22.2",
+  "npm": "10.9.7",
+  "test_files": 52,
+  "tests": 396,
+  "passed": 396,
+  "failed": 0,
+  "skipped": 0,
+  "cancelled": 0,
+  "commands": [
+    {
+      "name": "test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 6.438
+    },
+    {
+      "name": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 2.022
+    },
+    {
+      "name": "dependencies",
+      "command": [
+        "npm",
+        "ls",
+        "--depth=0"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.788
+    },
+    {
+      "name": "coverage",
+      "command": [
+        "node",
+        "--test",
+        "--experimental-test-coverage"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 6.362
+    },
+    {
+      "name": "coverage-source",
+      "command": [
+        "node",
+        "--test",
+        "--experimental-test-coverage",
+        "--test-coverage-include=src/js/**/*.js"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 6.467
+    },
+    {
+      "name": "benchmark-graph",
+      "command": [
+        "node",
+        "benchmarks/graph-performance.mjs"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.304
+    },
+    {
+      "name": "benchmark-summaries",
+      "command": [
+        "node",
+        "--expose-gc",
+        "benchmarks/run-summaries.mjs"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 7.249
+    }
+  ],
+  "source_coverage": {
+    "lines_pct": 69.75,
+    "branches_pct": 78.29,
+    "functions_pct": 73.6,
+    "represented_source_files": 69,
+    "source_files": 75,
+    "files_absent_from_coverage": [
+      "src/js/actions.js",
+      "src/js/magic-prompt.js",
+      "src/js/theme.js",
+      "src/js/flow-history.js",
+      "src/js/main.js",
+      "src/js/human-prompt.js"
+    ],
+    "limitation": "Node native test coverage includes loaded modules only; six unimported modules are not counted in denominator. Excludes test code and vendor. This is not whole-project source coverage."
+  },
+  "static_asset_references": 297,
+  "missing_static_assets": 0,
+  "build": "No frontend build script or bundler; src is shipped statically by Tauri. Native packaging is validated separately."
+}

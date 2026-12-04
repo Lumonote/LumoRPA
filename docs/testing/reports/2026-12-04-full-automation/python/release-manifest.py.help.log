@@ -1,0 +1,9 @@
+usage: release-manifest.py [-h] {validate-version,stamp,assemble} ...
+
+Validate one commit's installer set and assemble a Tauri static update feed.
+
+positional arguments:
+  {validate-version,stamp,assemble}
+
+options:
+  -h, --help            show this help message and exit

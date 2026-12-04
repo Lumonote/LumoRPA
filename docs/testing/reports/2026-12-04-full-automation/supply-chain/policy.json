@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Users/palmer/.cargo/bin/cargo-deny",
+    "--locked",
+    "--offline",
+    "--color",
+    "never",
+    "check",
+    "--show-stats",
+    "bans",
+    "licenses",
+    "sources"
+  ],
+  "exit_code": 1,
+  "duration_seconds": 0.469
+}

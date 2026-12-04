@@ -72,10 +72,16 @@ export function draftRecoveryState(draft, diskSource) {
 
 export function observeEditorState(state, controller) {
   for (const field of ["source", "savedSource", "flowPath"]) {
+    const descriptor = Object.getOwnPropertyDescriptor(state, field);
     let value = state[field];
     Object.defineProperty(state, field, { enumerable: true, configurable: true,
-      get: () => value,
-      set(next) { value = next; controller.capture(); },
+      get: () => descriptor?.get ? descriptor.get.call(state) : value,
+      set(next) {
+        // Preserve source subscribers already installed by the shared state.
+        if (descriptor?.set) descriptor.set.call(state, next);
+        else value = next;
+        controller.capture();
+      },
     });
   }
 }

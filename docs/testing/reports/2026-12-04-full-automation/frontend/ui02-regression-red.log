@@ -1,0 +1,276 @@
+TAP version 13
+# Subtest: rapid flow switching keeps the latest document when older reads finish late
+ok 1 - rapid flow switching keeps the latest document when older reads finish late
+  ---
+  duration_ms: 2.713834
+  type: 'test'
+  ...
+# Subtest: failed source reads preserve the current editor instead of loading an error comment
+ok 2 - failed source reads preserve the current editor instead of loading an error comment
+  ---
+  duration_ms: 0.144833
+  type: 'test'
+  ...
+# Subtest: edits made while another document is loading are preserved
+ok 3 - edits made while another document is loading are preserved
+  ---
+  duration_ms: 0.143875
+  type: 'test'
+  ...
+# Subtest: save-and-switch preserves edits made while the save is pending
+ok 4 - save-and-switch preserves edits made while the save is pending
+  ---
+  duration_ms: 0.975125
+  type: 'test'
+  ...
+# Subtest: switching documents clears the previous flow's debug resume and breakpoints
+ok 5 - switching documents clears the previous flow's debug resume and breakpoints
+  ---
+  duration_ms: 0.607958
+  type: 'test'
+  ...
+# Subtest: a malformed document remains editable without retaining the previous AST or inputs
+ok 6 - a malformed document remains editable without retaining the previous AST or inputs
+  ---
+  duration_ms: 0.281292
+  type: 'test'
+  ...
+# Subtest: save acknowledgement preserves edits made while disk write is pending
+ok 7 - save acknowledgement preserves edits made while disk write is pending
+  ---
+  duration_ms: 0.173292
+  type: 'test'
+  ...
+# Subtest: overlapping saves write in request order before switching documents
+ok 8 - overlapping saves write in request order before switching documents
+  ---
+  duration_ms: 0.325709
+  type: 'test'
+  ...
+# Subtest: editing a bundled example saves a user copy and executes that copy
+ok 9 - editing a bundled example saves a user copy and executes that copy
+  ---
+  duration_ms: 3.914125
+  type: 'test'
+  ...
+# Subtest: overlapping example saves reuse one user copy and retain the latest edit
+ok 10 - overlapping example saves reuse one user copy and retain the latest edit
+  ---
+  duration_ms: 0.45725
+  type: 'test'
+  ...
+# Subtest: cancelling while the editor saves prevents execution
+ok 11 - cancelling while the editor saves prevents execution
+  ---
+  duration_ms: 0.147625
+  type: 'test'
+  ...
+# Subtest: run_flow saves the edited snapshot before execution and retains its target
+ok 12 - run_flow saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.3165
+  type: 'test'
+  ...
+# Subtest: run_step saves the edited snapshot before execution and retains its target
+ok 13 - run_step saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.249584
+  type: 'test'
+  ...
+# Subtest: debug_flow saves the edited snapshot before execution and retains its target
+ok 14 - debug_flow saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.17425
+  type: 'test'
+  ...
+# Subtest: a failed execution shows its persisted step error and unlocks controls
+ok 15 - a failed execution shows its persisted step error and unlocks controls
+  ---
+  duration_ms: 1.062625
+  type: 'test'
+  ...
+# Subtest: a second execution request cannot overlap the active editor run
+ok 16 - a second execution request cannot overlap the active editor run
+  ---
+  duration_ms: 0.095791
+  type: 'test'
+  ...
+# Subtest: late artifact replies cannot replace the newer run's artifacts
+ok 17 - late artifact replies cannot replace the newer run's artifacts
+  ---
+  duration_ms: 0.134166
+  type: 'test'
+  ...
+# Subtest: progress arriving while final artifacts load cannot replace final output
+ok 18 - progress arriving while final artifacts load cannot replace final output
+  ---
+  duration_ms: 0.159416
+  type: 'test'
+  ...
+# Subtest: cancelling a known editor run never falls back to a background run
+ok 19 - cancelling a known editor run never falls back to a background run
+  ---
+  duration_ms: 0.188708
+  type: 'test'
+  ...
+# Subtest: background and delayed progress cannot overwrite the editor result
+ok 20 - background and delayed progress cannot overwrite the editor result
+  ---
+  duration_ms: 0.088541
+  type: 'test'
+  ...
+# Subtest: scalar JSON values are visible in both timeline and historical results
+ok 21 - scalar JSON values are visible in both timeline and historical results
+  ---
+  duration_ms: 28.534583
+  type: 'test'
+  ...
+# Subtest: historical selection stays consistent when older cost responses finish late
+ok 22 - historical selection stays consistent when older cost responses finish late
+  ---
+  duration_ms: 0.189416
+  type: 'test'
+  ...
+# Subtest: node result selection keeps loop instances and source identity isolated
+ok 23 - node result selection keeps loop instances and source identity isolated
+  ---
+  duration_ms: 4.900583
+  type: 'test'
+  ...
+# Subtest: visible run source hints follow edits and undo/redo without replacing results
+not ok 24 - visible run source hints follow edits and undo/redo without replacing results
+  ---
+  duration_ms: 0.771167
+  type: 'test'
+  location: '/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/apps/desktop/frontend/test/flow-execution.test.js:523:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + '运行源码与当前编辑器一致'
+    - '运行后源码已变更或切换流程'
+         ^
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: '运行后源码已变更或切换流程'
+  actual: '运行源码与当前编辑器一致'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/apps/desktop/frontend/test/flow-execution.test.js:538:35)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: visible run source hints distinguish identical source in another flow and reloads
+not ok 25 - visible run source hints distinguish identical source in another flow and reloads
+  ---
+  duration_ms: 0.467042
+  type: 'test'
+  location: '/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/apps/desktop/frontend/test/flow-execution.test.js:550:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + '运行源码与当前编辑器一致'
+    - '运行后源码已变更或切换流程'
+         ^
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: '运行后源码已变更或切换流程'
+  actual: '运行源码与当前编辑器一致'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/apps/desktop/frontend/test/flow-execution.test.js:562:10)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: unassociated historical results stay unassociated through editor changes
+ok 26 - unassociated historical results stay unassociated through editor changes
+  ---
+  duration_ms: 0.114167
+  type: 'test'
+  ...
+# Subtest: pending new results cannot relabel a visible previous run using the new snapshot
+ok 27 - pending new results cannot relabel a visible previous run using the new snapshot
+  ---
+  duration_ms: 0.252875
+  type: 'test'
+  ...
+# Subtest: history and step pages request explicit cursors without full payload calls
+ok 28 - history and step pages request explicit cursors without full payload calls
+  ---
+  duration_ms: 0.534416
+  type: 'test'
+  ...
+# Subtest: large table preview renders a bounded number of rows and columns
+ok 29 - large table preview renders a bounded number of rows and columns
+  ---
+  duration_ms: 3.599583
+  type: 'test'
+  ...
+# Subtest: nested single-step IPC includes exact selection path and maps its response
+ok 30 - nested single-step IPC includes exact selection path and maps its response
+  ---
+  duration_ms: 0.67425
+  type: 'test'
+  ...
+# Subtest: late per-step payload replies cannot replace the newer selected result
+ok 31 - late per-step payload replies cannot replace the newer selected result
+  ---
+  duration_ms: 4.749792
+  type: 'test'
+  ...
+# Subtest: result focus round trip preserves the selected loop instance
+ok 32 - result focus round trip preserves the selected loop instance
+  ---
+  duration_ms: 0.862416
+  type: 'test'
+  ...
+# Subtest: loop instance pages retain every result and navigate using exact global row indices
+ok 33 - loop instance pages retain every result and navigate using exact global row indices
+  ---
+  duration_ms: 11.415875
+  type: 'test'
+  ...
+# Subtest: selecting an unrun node invalidates an older deferred result
+ok 34 - selecting an unrun node invalidates an older deferred result
+  ---
+  duration_ms: 1.460042
+  type: 'test'
+  ...
+# Subtest: closing the result drawer cancels its pending payload
+ok 35 - closing the result drawer cancels its pending payload
+  ---
+  duration_ms: 1.793084
+  type: 'test'
+  ...
+# Subtest: an empty history page retains navigation to the previous page
+ok 36 - an empty history page retains navigation to the previous page
+  ---
+  duration_ms: 0.161708
+  type: 'test'
+  ...
+# Subtest: AI cost rows use bounded cursor pages and preserve previous navigation
+ok 37 - AI cost rows use bounded cursor pages and preserve previous navigation
+  ---
+  duration_ms: 2.991458
+  type: 'test'
+  ...
+# Subtest: history defaults do not focus graph and async output retains its button
+ok 38 - history defaults do not focus graph and async output retains its button
+  ---
+  duration_ms: 1.430583
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 36
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5889.498125

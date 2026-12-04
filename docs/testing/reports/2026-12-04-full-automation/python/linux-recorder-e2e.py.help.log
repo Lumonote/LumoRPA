@@ -1,0 +1,8 @@
+usage: linux-recorder-e2e.py [-h] --capture-binary CAPTURE_BINARY
+
+Exercise native X11/AT-SPI capture in an isolated Xvfb session, never a live
+desktop.
+
+options:
+  -h, --help            show this help message and exit
+  --capture-binary CAPTURE_BINARY

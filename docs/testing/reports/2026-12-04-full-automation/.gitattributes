@@ -1,0 +1,2 @@
+# Preserve terminal output formatting in captured test evidence.
+*.log -whitespace

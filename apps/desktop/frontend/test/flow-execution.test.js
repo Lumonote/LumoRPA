@@ -24,8 +24,13 @@ class Element extends EventTarget {
     return this.timelineSteps || [];
   }
   querySelector(selector) {
+    if (selector === "[data-run-source-hint]" && !this.innerHTML.includes("data-run-source-hint")) return null;
     this.children ||= new Map();
-    if (!this.children.has(selector)) this.children.set(selector, new Element());
+    if (!this.children.has(selector)) {
+      const child = new Element();
+      if (selector === "[data-run-source-hint]") child.textContent = this.innerHTML.match(/data-run-source-hint[^>]*>([^<]*)/)[1];
+      this.children.set(selector, child);
+    }
     return this.children.get(selector);
   }
   appendChild() {}
@@ -52,6 +57,14 @@ const { state } = await import("../src/js/state.js");
 const { ensureCurrentFlowSaved, loadFlow } = await import("../src/js/flows.js");
 const { runSelectedFlow, runStep, applyRunResponse, cancelActiveRun, updateRunProgress, setRunInFlight } = await import("../src/js/runs.js");
 const { startDebug } = await import("../src/js/debug.js");
+const { observeEditorState } = await import("../src/js/editor-drafts.js");
+const { snapshotSource, resetHistory, undoEdit, redoEdit } = await import("../src/js/editor/history.js");
+let draftCaptures = 0;
+// Match boot(): draft observation is installed after importing the run module.
+observeEditorState(state, { capture: () => { draftCaptures++; } });
+
+const sourceHint = (box) => box.querySelector("[data-run-source-hint]")?.textContent
+  ?? box.innerHTML.match(/class="hint">([^<]*)/)[1];
 
 const source = (message) => `apiVersion: lumorpa.io/v1
 kind: Flow
@@ -505,6 +518,111 @@ test("node result selection keeps loop instances and source identity isolated", 
   assert.ok(reads.includes(1));
   state.source += "# changed";
   assert.equal(selectNodeRunResult([0, "do", 0]), false);
+});
+
+test("visible run source hints follow edits and undo/redo without replacing results", async () => {
+  reset();
+  resetHistory();
+  invoke = async () => [];
+  setRunInFlight(true);
+  const runId = state.inFlightRunId;
+  await applyRunResponse({ ...response(runId), steps: [{ path: "log", state: "ok", outputJson: "retained-output" }] });
+  const boxes = ["timelineDetail", "graphResultDetail"].map((id) => document.getElementById(id));
+  const previews = boxes.map((box) => box.querySelector("[data-result-preview]"));
+  const activeStep = state.activeStepRun;
+  for (const box of boxes) assert.equal(sourceHint(box), "运行源码与当前编辑器一致");
+  const captures = draftCaptures;
+  snapshotSource("edit");
+  state.source = source("changed");
+  assert.ok(draftCaptures > captures, "source notifications must coexist with draft recovery");
+  for (const box of boxes) assert.equal(sourceHint(box), "运行后源码已变更或切换流程");
+  assert.equal(undoEdit(), true);
+  for (const box of boxes) assert.equal(sourceHint(box), "运行源码与当前编辑器一致");
+  assert.equal(redoEdit(), true);
+  for (const box of boxes) assert.equal(sourceHint(box), "运行后源码已变更或切换流程");
+  boxes.forEach((box, index) => {
+    assert.equal(box.querySelector("[data-result-preview]"), previews[index]);
+    assert.match(box.innerHTML, /retained-output/);
+  });
+  assert.equal(state.activeStepRun, activeStep);
+});
+
+test("visible run source hints distinguish identical source in another flow and reloads", async () => {
+  reset();
+  const originalPath = state.flowPath;
+  const originalSource = state.source;
+  state.savedSource = state.source;
+  invoke = async (cmd, args) => cmd === "inspect_flow" ? summary(args.path)
+    : cmd === "read_flow_source" ? originalSource : [];
+  setRunInFlight(true);
+  await applyRunResponse({ ...response(state.inFlightRunId), steps: [{ path: "log", state: "ok", outputJson: "original-run" }] });
+  const box = document.getElementById("timelineDetail");
+  await loadFlow("/flows/other.yaml");
+  assert.equal(state.source, originalSource);
+  assert.equal(sourceHint(box), "运行后源码已变更或切换流程");
+  await loadFlow(originalPath);
+  assert.equal(sourceHint(box), "运行源码与当前编辑器一致");
+  state.source = "spec: [invalid YAML";
+  assert.equal(sourceHint(box), "运行后源码已变更或切换流程");
+});
+
+test("unassociated historical results stay unassociated through editor changes", async () => {
+  reset();
+  invoke = async () => [];
+  await applyRunResponse({ ...response("unassociated-history"), steps: [{ path: "log", state: "ok" }] });
+  const box = document.getElementById("timelineDetail");
+  assert.equal(sourceHint(box), "此运行的源码未关联当前编辑器");
+  state.source = source("changed");
+  state.flowPath = "/flows/other.yaml";
+  assert.equal(sourceHint(box), "此运行的源码未关联当前编辑器");
+});
+
+test("pending new results cannot relabel a visible previous run using the new snapshot", async () => {
+  reset();
+  invoke = async () => [];
+  const originalSource = state.source;
+  setRunInFlight(true);
+  await applyRunResponse({ ...response(state.inFlightRunId), steps: [{ path: "log", state: "ok", outputJson: "previous-run" }] });
+  const box = document.getElementById("timelineDetail");
+  state.source = source("next-run");
+  setRunInFlight(true);
+  const artifacts = deferred();
+  invoke = async () => artifacts.promise;
+  const pending = applyRunResponse({ ...response(state.inFlightRunId), steps: [{ path: "log", state: "ok", outputJson: "next-run" }] });
+  state.source = originalSource;
+  assert.equal(sourceHint(box), "运行源码与当前编辑器一致", "visible detail still belongs to the previous run");
+  artifacts.resolve([]);
+  await pending;
+  assert.match(box.innerHTML, /next-run/);
+  assert.equal(sourceHint(box), "运行后源码已变更或切换流程");
+});
+
+test("a previous timeline clicked during history loading cannot borrow the next run identity", async () => {
+  const { showHistoricalRun } = await import("../src/js/runs.js");
+  reset();
+  invoke = async () => [];
+  setRunInFlight(true);
+  const previousRunId = state.inFlightRunId;
+  await applyRunResponse({ ...response(previousRunId), steps: [{ path: "log", state: "ok", outputJson: "previous-run" }] });
+  state.source = source("next-run");
+  setRunInFlight(true);
+  const nextRunId = state.inFlightRunId;
+  const costs = deferred();
+  const requested = deferred();
+  invoke = async (cmd) => {
+    if (cmd === "show_run") return { run: { id: nextRunId }, steps: [] };
+    if (cmd === "run_cost") { requested.resolve(); return costs.promise; }
+    return [];
+  };
+  const loading = showHistoricalRun(nextRunId);
+  await requested.promise;
+  document.getElementById("timelineTrack").querySelectorAll(".timeline-step")[0].dispatchEvent(new Event("click"));
+  const box = document.getElementById("timelineDetail");
+  assert.match(box.innerHTML, new RegExp(previousRunId));
+  const hint = sourceHint(box);
+  costs.resolve([]);
+  await loading;
+  assert.notEqual(hint, "运行源码与当前编辑器一致");
 });
 
 test("history and step pages request explicit cursors without full payload calls", async () => {

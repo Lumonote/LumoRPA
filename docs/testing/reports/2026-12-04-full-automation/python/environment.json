@@ -1,0 +1,43 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12 (main, Feb  3 2026, 17:53:27) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "tools": {
+    "bash": "/bin/bash",
+    "minisign": "/opt/homebrew/bin/minisign",
+    "sshd": "/usr/sbin/sshd",
+    "ssh-keygen": "/usr/bin/ssh-keygen",
+    "sftp": "/usr/bin/sftp",
+    "openssl": "/opt/homebrew/bin/openssl",
+    "Xvfb": null,
+    "dbus-run-session": null,
+    "xdotool": null,
+    "xinput": null,
+    "tauri-driver": null,
+    "WebKitWebDriver": null,
+    "shellcheck": "/opt/homebrew/bin/shellcheck",
+    "actionlint": "/opt/homebrew/bin/actionlint"
+  },
+  "knownModelDirectories": [
+    {
+      "path": "/Users/palmer/.lumorpa/models/ocr",
+      "exists": false
+    },
+    {
+      "path": "/Users/palmer/Library/Application Support/io.lumorpa.desktop/models/ocr",
+      "exists": false
+    },
+    {
+      "path": "/private/tmp/lumorpa-real-ocr-20261110/home/models/ocr",
+      "exists": false
+    }
+  ],
+  "ocrPythonModules": {
+    "torch": false,
+    "torchvision": false,
+    "transformers": false,
+    "PIL": false,
+    "accelerate": false
+  },
+  "LUMO_OCR_PYTHON_configured": false,
+  "LUMO_HOME_configured": false
+}

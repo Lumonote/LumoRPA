@@ -1,0 +1,11 @@
+{
+  "name": "coverage-source",
+  "command": [
+    "node",
+    "--test",
+    "--experimental-test-coverage",
+    "--test-coverage-include=src/js/**/*.js"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 6.467
+}

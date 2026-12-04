@@ -1,0 +1,12 @@
+usage: desktop-e2e.py [-h] [--application APPLICATION] [--driver DRIVER]
+                      [--artifacts ARTIFACTS]
+
+Drive the shipped Tauri webview over W3C WebDriver, with no mocked IPC. Linux:
+install tauri-driver + WebKitWebDriver, build the desktop binary, then run
+under xvfb-run. Uses only the Python standard library. See desktop-e2e.md.
+
+options:
+  -h, --help            show this help message and exit
+  --application APPLICATION
+  --driver DRIVER
+  --artifacts ARTIFACTS

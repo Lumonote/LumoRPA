@@ -1,0 +1,280 @@
+TAP version 13
+# Subtest: draft autosave preserves invalid YAML and serializes a newer edit after an old write
+ok 1 - draft autosave preserves invalid YAML and serializes a newer edit after an old write
+  ---
+  duration_ms: 1.523917
+  type: 'test'
+  ...
+# Subtest: a save acknowledgement cannot delete the newer unsaved revision
+ok 2 - a save acknowledgement cannot delete the newer unsaved revision
+  ---
+  duration_ms: 0.904458
+  type: 'test'
+  ...
+# Subtest: draft storage failures reject flush and prevent exit confirmation
+ok 3 - draft storage failures reject flush and prevent exit confirmation
+  ---
+  duration_ms: 0.271833
+  type: 'test'
+  ...
+# Subtest: exit waits for durable draft flush, cancellation does not confirm, and save errors stop exit
+ok 4 - exit waits for durable draft flush, cancellation does not confirm, and save errors stop exit
+  ---
+  duration_ms: 0.191625
+  type: 'test'
+  ...
+# Subtest: recovery distinguishes changed disk content and leaves the disk baseline intact
+ok 5 - recovery distinguishes changed disk content and leaves the disk baseline intact
+  ---
+  duration_ms: 0.192708
+  type: 'test'
+  ...
+# Subtest: a failed draft listing followed by a clean disk load cannot delete unseen recovery data
+ok 6 - a failed draft listing followed by a clean disk load cannot delete unseen recovery data
+  ---
+  duration_ms: 0.19275
+  type: 'test'
+  ...
+# Subtest: rapid flow switching keeps the latest document when older reads finish late
+ok 7 - rapid flow switching keeps the latest document when older reads finish late
+  ---
+  duration_ms: 2.623708
+  type: 'test'
+  ...
+# Subtest: failed source reads preserve the current editor instead of loading an error comment
+ok 8 - failed source reads preserve the current editor instead of loading an error comment
+  ---
+  duration_ms: 0.156625
+  type: 'test'
+  ...
+# Subtest: edits made while another document is loading are preserved
+ok 9 - edits made while another document is loading are preserved
+  ---
+  duration_ms: 0.161
+  type: 'test'
+  ...
+# Subtest: save-and-switch preserves edits made while the save is pending
+ok 10 - save-and-switch preserves edits made while the save is pending
+  ---
+  duration_ms: 0.578
+  type: 'test'
+  ...
+# Subtest: switching documents clears the previous flow's debug resume and breakpoints
+ok 11 - switching documents clears the previous flow's debug resume and breakpoints
+  ---
+  duration_ms: 0.22475
+  type: 'test'
+  ...
+# Subtest: a malformed document remains editable without retaining the previous AST or inputs
+ok 12 - a malformed document remains editable without retaining the previous AST or inputs
+  ---
+  duration_ms: 0.303041
+  type: 'test'
+  ...
+# Subtest: save acknowledgement preserves edits made while disk write is pending
+ok 13 - save acknowledgement preserves edits made while disk write is pending
+  ---
+  duration_ms: 0.1975
+  type: 'test'
+  ...
+# Subtest: overlapping saves write in request order before switching documents
+ok 14 - overlapping saves write in request order before switching documents
+  ---
+  duration_ms: 0.3875
+  type: 'test'
+  ...
+# Subtest: editing a bundled example saves a user copy and executes that copy
+ok 15 - editing a bundled example saves a user copy and executes that copy
+  ---
+  duration_ms: 3.382333
+  type: 'test'
+  ...
+# Subtest: overlapping example saves reuse one user copy and retain the latest edit
+ok 16 - overlapping example saves reuse one user copy and retain the latest edit
+  ---
+  duration_ms: 0.545375
+  type: 'test'
+  ...
+# Subtest: cancelling while the editor saves prevents execution
+ok 17 - cancelling while the editor saves prevents execution
+  ---
+  duration_ms: 0.181042
+  type: 'test'
+  ...
+# Subtest: run_flow saves the edited snapshot before execution and retains its target
+ok 18 - run_flow saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.359834
+  type: 'test'
+  ...
+# Subtest: run_step saves the edited snapshot before execution and retains its target
+ok 19 - run_step saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.287708
+  type: 'test'
+  ...
+# Subtest: debug_flow saves the edited snapshot before execution and retains its target
+ok 20 - debug_flow saves the edited snapshot before execution and retains its target
+  ---
+  duration_ms: 0.206083
+  type: 'test'
+  ...
+# Subtest: a failed execution shows its persisted step error and unlocks controls
+ok 21 - a failed execution shows its persisted step error and unlocks controls
+  ---
+  duration_ms: 1.3165
+  type: 'test'
+  ...
+# Subtest: a second execution request cannot overlap the active editor run
+ok 22 - a second execution request cannot overlap the active editor run
+  ---
+  duration_ms: 0.127083
+  type: 'test'
+  ...
+# Subtest: late artifact replies cannot replace the newer run's artifacts
+ok 23 - late artifact replies cannot replace the newer run's artifacts
+  ---
+  duration_ms: 0.11825
+  type: 'test'
+  ...
+# Subtest: progress arriving while final artifacts load cannot replace final output
+ok 24 - progress arriving while final artifacts load cannot replace final output
+  ---
+  duration_ms: 0.174375
+  type: 'test'
+  ...
+# Subtest: cancelling a known editor run never falls back to a background run
+ok 25 - cancelling a known editor run never falls back to a background run
+  ---
+  duration_ms: 0.191625
+  type: 'test'
+  ...
+# Subtest: background and delayed progress cannot overwrite the editor result
+ok 26 - background and delayed progress cannot overwrite the editor result
+  ---
+  duration_ms: 0.089334
+  type: 'test'
+  ...
+# Subtest: scalar JSON values are visible in both timeline and historical results
+ok 27 - scalar JSON values are visible in both timeline and historical results
+  ---
+  duration_ms: 32.243708
+  type: 'test'
+  ...
+# Subtest: historical selection stays consistent when older cost responses finish late
+ok 28 - historical selection stays consistent when older cost responses finish late
+  ---
+  duration_ms: 0.190792
+  type: 'test'
+  ...
+# Subtest: node result selection keeps loop instances and source identity isolated
+ok 29 - node result selection keeps loop instances and source identity isolated
+  ---
+  duration_ms: 4.825042
+  type: 'test'
+  ...
+# Subtest: visible run source hints follow edits and undo/redo without replacing results
+ok 30 - visible run source hints follow edits and undo/redo without replacing results
+  ---
+  duration_ms: 0.552833
+  type: 'test'
+  ...
+# Subtest: visible run source hints distinguish identical source in another flow and reloads
+ok 31 - visible run source hints distinguish identical source in another flow and reloads
+  ---
+  duration_ms: 0.63325
+  type: 'test'
+  ...
+# Subtest: unassociated historical results stay unassociated through editor changes
+ok 32 - unassociated historical results stay unassociated through editor changes
+  ---
+  duration_ms: 0.135916
+  type: 'test'
+  ...
+# Subtest: pending new results cannot relabel a visible previous run using the new snapshot
+ok 33 - pending new results cannot relabel a visible previous run using the new snapshot
+  ---
+  duration_ms: 0.280833
+  type: 'test'
+  ...
+# Subtest: a previous timeline clicked during history loading cannot borrow the next run identity
+ok 34 - a previous timeline clicked during history loading cannot borrow the next run identity
+  ---
+  duration_ms: 0.401875
+  type: 'test'
+  ...
+# Subtest: history and step pages request explicit cursors without full payload calls
+ok 35 - history and step pages request explicit cursors without full payload calls
+  ---
+  duration_ms: 0.449958
+  type: 'test'
+  ...
+# Subtest: large table preview renders a bounded number of rows and columns
+ok 36 - large table preview renders a bounded number of rows and columns
+  ---
+  duration_ms: 3.145333
+  type: 'test'
+  ...
+# Subtest: nested single-step IPC includes exact selection path and maps its response
+ok 37 - nested single-step IPC includes exact selection path and maps its response
+  ---
+  duration_ms: 0.711208
+  type: 'test'
+  ...
+# Subtest: late per-step payload replies cannot replace the newer selected result
+ok 38 - late per-step payload replies cannot replace the newer selected result
+  ---
+  duration_ms: 5.821084
+  type: 'test'
+  ...
+# Subtest: result focus round trip preserves the selected loop instance
+ok 39 - result focus round trip preserves the selected loop instance
+  ---
+  duration_ms: 0.982084
+  type: 'test'
+  ...
+# Subtest: loop instance pages retain every result and navigate using exact global row indices
+ok 40 - loop instance pages retain every result and navigate using exact global row indices
+  ---
+  duration_ms: 8.319791
+  type: 'test'
+  ...
+# Subtest: selecting an unrun node invalidates an older deferred result
+ok 41 - selecting an unrun node invalidates an older deferred result
+  ---
+  duration_ms: 2.011083
+  type: 'test'
+  ...
+# Subtest: closing the result drawer cancels its pending payload
+ok 42 - closing the result drawer cancels its pending payload
+  ---
+  duration_ms: 1.797084
+  type: 'test'
+  ...
+# Subtest: an empty history page retains navigation to the previous page
+ok 43 - an empty history page retains navigation to the previous page
+  ---
+  duration_ms: 0.186958
+  type: 'test'
+  ...
+# Subtest: AI cost rows use bounded cursor pages and preserve previous navigation
+ok 44 - AI cost rows use bounded cursor pages and preserve previous navigation
+  ---
+  duration_ms: 4.199541
+  type: 'test'
+  ...
+# Subtest: history defaults do not focus graph and async output retains its button
+ok 45 - history defaults do not focus graph and async output retains its button
+  ---
+  duration_ms: 1.553333
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5889.685625

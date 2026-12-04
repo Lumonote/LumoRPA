@@ -1,0 +1,4 @@
+Observed tool command: git clone --depth 1 https://github.com/rustsec/advisory-db /private/tmp/lumorpa-supply-chain-20261204-ifupzbc0/advisory-dbs/advisory-db-3157b0e258782691
+Exit code: 128
+Cloning into '/private/tmp/lumorpa-supply-chain-20261204-ifupzbc0/advisory-dbs/advisory-db-3157b0e258782691'...
+fatal: unable to access 'https://github.com/rustsec/advisory-db/': Could not resolve host: github.com

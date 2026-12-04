@@ -1,0 +1,77 @@
+
+In scripts/build-desktop.sh line 334:
+          $lp)
+          ^-^ SC2254 (warning): Quote expansions in case patterns to match literally rather than as a glob.
+
+
+In scripts/build-desktop.sh line 390:
+  local dmg_digest
+        ^--------^ SC2034 (warning): dmg_digest appears unused. Verify use (or export if used externally).
+
+
+In scripts/build-desktop.sh line 407:
+    set -- $(dir_files "$BUNDLE_ROOT" | LC_ALL=C sort)
+           ^-- SC2046 (warning): Quote this to prevent word splitting.
+
+
+In scripts/check-runner-labels.sh line 91:
+  script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+                      ^-- SC1007 (warning): Remove space after = if trying to assign a value (for empty string, use var='' ... ).
+
+
+In scripts/check-runner-labels.sh line 92:
+  root=$(CDPATH= cd -- "$script_dir/.." && pwd)
+                ^-- SC1007 (warning): Remove space after = if trying to assign a value (for empty string, use var='' ... ).
+
+
+In scripts/check-runner-labels.sh line 194:
+        # A runner label: starts with a letter, contains a '-', no '$'/'{'/'%'.
+                                                                        ^-- SC1083 (warning): This { is literal. Check expression (missing ;/\n?) or quote it.
+
+
+In scripts/package-cli.sh line 133:
+  cargo build --release -p lumo-cli --target x86_64-apple-darwin $CLI_CARGO_FEATURES
+                                                                 ^-----------------^ SC2086 (info): Double quote to prevent globbing and word splitting.
+
+Did you mean:
+  cargo build --release -p lumo-cli --target x86_64-apple-darwin "$CLI_CARGO_FEATURES"
+
+
+In scripts/package-cli.sh line 134:
+  cargo build --release -p lumo-cli --target aarch64-apple-darwin $CLI_CARGO_FEATURES
+                                                                  ^-----------------^ SC2086 (info): Double quote to prevent globbing and word splitting.
+
+Did you mean:
+  cargo build --release -p lumo-cli --target aarch64-apple-darwin "$CLI_CARGO_FEATURES"
+
+
+In scripts/package-cli.sh line 144:
+  cargo build --release -p lumo-cli --target "$TARGET" $CLI_CARGO_FEATURES
+                                                       ^-----------------^ SC2086 (info): Double quote to prevent globbing and word splitting.
+
+Did you mean:
+  cargo build --release -p lumo-cli --target "$TARGET" "$CLI_CARGO_FEATURES"
+
+
+In scripts/package-cli.sh line 154:
+  cargo build --release -p lumo-cli $CLI_CARGO_FEATURES
+                                    ^-----------------^ SC2086 (info): Double quote to prevent globbing and word splitting.
+
+Did you mean:
+  cargo build --release -p lumo-cli "$CLI_CARGO_FEATURES"
+
+
+In scripts/package-release.sh line 158:
+  local complete_declared
+        ^---------------^ SC2034 (warning): complete_declared appears unused. Verify use (or export if used externally).
+
+
+In scripts/package-release.sh line 421:
+  ls -1sh "$ROOT/dist"/lumorpa-"$VERSION"-* | sed 's/^/   /'
+  ^-- SC2012 (info): Use find instead of ls to better handle non-alphanumeric filenames.
+                      ^-------^ SC2140 (warning): Word is of the form "A"B"C" (B indicated). Did you mean "ABC" or "A\"B\"C"?
+
+For more information:
+  https://www.shellcheck.net/wiki/SC1007 -- Remove space after = if trying to...
+  https://www.shellcheck.net/wiki/SC1083 -- This { is literal. Check expressi...
+  https://www.shellcheck.net/wiki/SC2034 -- complete_declared appears unused....

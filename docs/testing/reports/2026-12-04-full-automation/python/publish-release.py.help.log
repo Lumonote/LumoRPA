@@ -1,0 +1,9 @@
+usage: publish-release.py [-h] --assets ASSETS --tag TAG --sha SHA
+
+Stage verified releases, then publish with recoverable channel promotion.
+
+options:
+  -h, --help       show this help message and exit
+  --assets ASSETS
+  --tag TAG
+  --sha SHA

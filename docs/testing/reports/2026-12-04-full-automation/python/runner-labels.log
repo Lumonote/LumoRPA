@@ -1,0 +1,14 @@
+check-runner-labels: scanned 6 file(s) under /Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA
+check-runner-labels: --list (one line per distinct file:label hit)
+FLOATING .github/workflows/ci.yml  ubuntu-latest
+FLOATING .github/workflows/ci.yml  windows-latest
+FLOATING .github/workflows/release.yml  windows-latest
+check-runner-labels: totals: retired=0 floating=3
+
+warning: floating runner label(s) in use (NOT a failure):
+  FLOATING .github/workflows/ci.yml  ubuntu-latest
+  FLOATING .github/workflows/ci.yml  windows-latest
+  FLOATING .github/workflows/release.yml  windows-latest
+  A floating label can silently move the base image under a job that
+  asserts exact toolchain behaviour. Prefer a pinned label there.
+OK: no retired runner labels in 6 scanned file(s).

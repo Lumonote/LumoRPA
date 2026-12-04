@@ -1,0 +1,24 @@
+usage: ocr-acceptance.py [-h] --home HOME [--model MODEL] [--lumo LUMO]
+                         [--python PYTHON] --output OUTPUT
+                         [--timeout-ms TIMEOUT_MS] [--max-cer MAX_CER]
+                         [--ignore-whitespace]
+                         manifest
+
+Measure real, offline local OCR through the shipped Lumo CLI. Uses an existing
+model home, never downloads models, and writes no run history. Python standard
+library only; Linux/macOS process-tree RSS is sampled via ps. See
+docs/testing/local-ocr.md for the manifest and interpretation of results.
+
+positional arguments:
+  manifest              JSON manifest with local images and reference text
+
+options:
+  -h, --help            show this help message and exit
+  --home HOME           existing Lumo home containing models/ocr
+  --model MODEL         ModelScope model id; overrides manifest.model
+  --lumo LUMO           path to a built Lumo CLI
+  --python PYTHON       existing OCR Python interpreter (sets LUMO_OCR_PYTHON)
+  --output OUTPUT       directory for report.json and per-case logs
+  --timeout-ms TIMEOUT_MS
+  --max-cer MAX_CER
+  --ignore-whitespace   exclude whitespace from both sides when computing CER

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "tool": "cargo-deny 0.19.8",
+  "configuration": "Repository deny.toml; graph.all-features=true",
+  "macos_policy": {
+    "target": "aarch64-apple-darwin",
+    "all_features": true,
+    "exit_code": 0,
+    "bans": {
+      "errors": 0,
+      "warnings": 54,
+      "notes": 0
+    },
+    "licenses": {
+      "errors": 0,
+      "warnings": 0,
+      "notes": 640
+    },
+    "sources": {
+      "errors": 0,
+      "warnings": 0,
+      "notes": 0
+    },
+    "warning_codes": {
+      "duplicate": 53,
+      "wildcard": 1
+    }
+  },
+  "all_platform_policy": {
+    "exit_code": 1,
+    "status": "blocked_before_rule_evaluation",
+    "reason": "Missing cached target dependencies: xcb 1.7.0 and alsa 0.9.1; offline mode refused download."
+  },
+  "advisories": {
+    "status": "not_evaluated",
+    "reason": "Existing RustSec advisory cache empty. Temporary database fetch did not succeed; direct public clone failed because github.com could not be resolved. No advisories pass/fail conclusion."
+  },
+  "scope_note": "Further work stopped following parent direction to focus on requested real GUI automation. No dependencies, source or configuration updated; no tools installed."
+}

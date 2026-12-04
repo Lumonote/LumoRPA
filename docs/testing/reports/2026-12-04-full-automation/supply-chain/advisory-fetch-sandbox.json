@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/Users/palmer/.cargo/bin/cargo-deny",
+    "--locked",
+    "--color",
+    "never",
+    "fetch",
+    "--config",
+    "/private/tmp/lumorpa-supply-chain-20261204-ifupzbc0/deny.toml",
+    "db"
+  ],
+  "exit_code": 1,
+  "duration_seconds": 0.058
+}

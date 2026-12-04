@@ -1,0 +1,67 @@
+{
+  "python": {
+    "total": 59,
+    "passed": 59,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exitCode": 0,
+    "byModule": {
+      "test_acceptance_errors": 3,
+      "test_linux_recorder": 9,
+      "test_ocr_acceptance": 12,
+      "test_release_delivery": 35
+    },
+    "initialSandboxFailure": "ps denied; 4 failures and 1 error resolved on unsandboxed rerun"
+  },
+  "pythonSyntax": {
+    "files": 12,
+    "failed": 0
+  },
+  "shellSyntax": {
+    "files": 6,
+    "failed": 0
+  },
+  "pythonCliHelp": {
+    "scripts": 6,
+    "failed": 0
+  },
+  "shellcheckDelivery": {
+    "files": 2,
+    "exitCode": 0
+  },
+  "shellcheckAll": {
+    "files": 6,
+    "exitCode": 1,
+    "diagnostics": 13
+  },
+  "actionlint": {
+    "exitCode": 0
+  },
+  "runnerLabelGuard": {
+    "exitCode": 0,
+    "files": 6,
+    "retired": 0,
+    "floating": 3
+  },
+  "realSecureTransfer": {
+    "status": "not run",
+    "reason": "User narrowed active testing to direct browser/desktop UI before the fresh Rust test binary was available"
+  },
+  "realOcr": {
+    "status": "not run",
+    "reason": "Known model homes and current Python model dependencies absent"
+  },
+  "linuxNativeRecorder": {
+    "status": "not run",
+    "reason": "macOS host; missing Linux/Xvfb/AT-SPI prerequisites"
+  },
+  "tauriNativeWebDriver": {
+    "status": "not run",
+    "reason": "macOS host; native runner requires Linux"
+  },
+  "signedInstallAndUpdate": {
+    "status": "not run",
+    "reason": "Requires signed artifacts and supported platform runners"
+  }
+}

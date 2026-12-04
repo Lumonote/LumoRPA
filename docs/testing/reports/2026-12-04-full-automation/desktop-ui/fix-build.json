@@ -1,0 +1,11 @@
+{
+  "binary_sha256": "5e10577c93c249a944b3421a97d87c7039ad3f86f715917ea9ba79987d7ed28b",
+  "binary_size": 150072176,
+  "app_path": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/target/ui-test/LumoRPA UI Test.app",
+  "files": {
+    "state.js": "81e3cd84f998d55edfd0491d6e36684a13665cfbd77b1096d4f92dab811cdb7a",
+    "runs.js": "f5f8e3194b16aab427d1bd09efd3e41ded5cbba988de1247478b42c6bcb9f0b5",
+    "flows.js": "4785eafe3c97175c69c0a24e0d1bebed0e4921aa9d20dec7501074b54f6ac227",
+    "editor-drafts.js": "70428eb2c3ab27a1b1eaf1d8d12d7fee833eaba15c2f98b273b6fcf3270949b8"
+  }
+}

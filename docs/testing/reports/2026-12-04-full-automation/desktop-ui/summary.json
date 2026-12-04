@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "commit": "f5bc26d4e37b9d81de1267ad9e697d228bf5b32a",
+  "scope": "native macOS Tauri UI acceptance",
+  "checkpoints": 18,
+  "passed": 16,
+  "issues": 2,
+  "findings": [
+    "UI-01",
+    "UI-02"
+  ],
+  "flow_runs": {
+    "success": 3,
+    "expected_failure": 1
+  },
+  "agent_runs_completed": 1,
+  "scheduled_jobs_cancelled": 1,
+  "business_source_modified": false,
+  "whole_project_passed": false
+}

@@ -1,0 +1,2 @@
+$ /Users/palmer/.cargo/bin/cargo-deny --locked --color never fetch --config /private/tmp/lumorpa-supply-chain-20261204-ifupzbc0/deny.toml db
+2026-12-04 10:29:38 [ERROR] failed to fetch database: failed to get 'FETCH_HEAD' metadata: failed to parse ISO-8601 timestamp 'fatal: cannot change to '/private/tmp/lumorpa-supply-chain-20261204-ifupzbc0/advisory-dbs/advisory-db-3157b0e258782691': No such file or directory': failed to parse year in date: failed to parse four digit integer as year: invalid digit, expected 0-9 but got f

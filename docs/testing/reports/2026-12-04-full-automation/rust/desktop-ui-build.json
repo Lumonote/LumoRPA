@@ -1,0 +1,22 @@
+{
+  "name": "desktop-ui-build",
+  "command": [
+    "env",
+    "CARGO_INCREMENTAL=0",
+    "CARGO_PROFILE_DEV_DEBUG=0",
+    "CARGO_BUILD_JOBS=2",
+    "TAURI_CONFIG={\"identifier\":\"io.lumorpa.automationtest\",\"productName\":\"LumoRPA UI Test\"}",
+    "cargo",
+    "build",
+    "-p",
+    "lumorpa-desktop",
+    "--locked",
+    "--offline",
+    "--bin",
+    "lumorpa-desktop"
+  ],
+  "started_utc": "2026-12-04T10:32:25.522884+00:00",
+  "duration_s": 12.296,
+  "exit_code": 0,
+  "log": "/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/docs/testing/reports/2026-12-04-full-automation/rust/desktop-ui-build.log"
+}

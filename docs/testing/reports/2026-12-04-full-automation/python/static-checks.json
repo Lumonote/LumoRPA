@@ -1,0 +1,57 @@
+[
+  {
+    "name": "python-syntax",
+    "command": "ast.parse for tracked/local Python source files discovered by rg",
+    "exitCode": 0,
+    "fileCount": 12
+  },
+  {
+    "name": "shell-syntax",
+    "command": "bash -n run separately on each of 6 scripts",
+    "exitCode": 0,
+    "elapsedSeconds": 0.004,
+    "fileCount": 6
+  },
+  {
+    "name": "shellcheck",
+    "command": [
+      "shellcheck",
+      "scripts/build-desktop.sh",
+      "scripts/check-runner-labels.sh",
+      "scripts/macos-release-signing.sh",
+      "scripts/package-ci-release.sh",
+      "scripts/package-cli.sh",
+      "scripts/package-release.sh"
+    ],
+    "exitCode": 1,
+    "elapsedSeconds": 0.457
+  },
+  {
+    "name": "actionlint",
+    "command": [
+      "actionlint",
+      "-color"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 0.234
+  },
+  {
+    "name": "runner-labels",
+    "command": [
+      "bash",
+      "scripts/check-runner-labels.sh",
+      "--list"
+    ],
+    "exitCode": 0,
+    "elapsedSeconds": 0.29
+  },
+  {
+    "name": "shellcheck-delivery",
+    "command": [
+      "shellcheck",
+      "scripts/package-ci-release.sh",
+      "scripts/macos-release-signing.sh"
+    ],
+    "exitCode": 0
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "dependencies",
+  "command": [
+    "npm",
+    "ls",
+    "--depth=0"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 0.788
+}

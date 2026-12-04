@@ -1,0 +1,64 @@
+$ env CARGO_INCREMENTAL=0 CARGO_PROFILE_DEV_DEBUG=0 CARGO_BUILD_JOBS=2 cargo build -p lumorpa-desktop --locked --offline
+   Compiling tokio v1.52.3
+   Compiling slab v0.4.12
+   Compiling futures-util v0.3.32
+   Compiling tracing-core v0.1.36
+   Compiling tracing v0.1.44
+   Compiling rustls v0.23.46
+   Compiling futures-executor v0.3.32
+   Compiling futures v0.3.32
+   Compiling hyper v1.9.0
+   Compiling tokio-rustls v0.26.4
+   Compiling tower v0.5.3
+   Compiling hyper-util v0.1.20
+   Compiling cookie-factory v0.3.3
+   Compiling tokio-util v0.7.18
+   Compiling age-core v0.11.0
+   Compiling hyper-rustls v0.27.9
+   Compiling i18n-embed v0.15.4
+   Compiling tower-http v0.6.11
+   Compiling age v0.11.3
+   Compiling zopfli v0.8.3
+   Compiling zip v2.4.2
+   Compiling tauri-utils v2.9.3
+   Compiling lumo-storage v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-storage)
+   Compiling tokio-stream v0.1.18
+   Compiling rustix v1.1.4
+   Compiling tungstenite v0.23.0
+   Compiling tauri-runtime v2.11.2
+   Compiling sqlx-core v0.8.6
+   Compiling reqwest v0.12.28
+   Compiling lumo-core v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-core)
+   Compiling tao v0.35.3
+   Compiling tauri-runtime-wry v2.11.2
+   Compiling async-tungstenite v0.27.0
+   Compiling lopdf v0.45.0
+   Compiling tauri v2.11.2
+   Compiling chromiumoxide v0.7.0
+   Compiling calamine v0.26.1
+   Compiling sqlx-mysql v0.8.6
+   Compiling sqlx-postgres v0.8.6
+   Compiling async-imap v0.11.2
+   Compiling umya-spreadsheet v2.3.3
+   Compiling lettre v0.11.23
+   Compiling lumo-doc v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-doc)
+   Compiling xcap v0.4.1
+   Compiling sqlx v0.8.6
+   Compiling suppaftp v12.2.1
+   Compiling xattr v1.6.1
+   Compiling rust_xlsxwriter v0.79.4
+   Compiling rustls-platform-verifier v0.7.0
+   Compiling tar v0.4.46
+   Compiling reqwest v0.13.4
+   Compiling lumo-actions v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-actions)
+   Compiling tempfile v3.27.0
+   Compiling lumo-skills v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-skills)
+   Compiling tauri-plugin-updater v2.10.1
+   Compiling tauri-plugin-global-shortcut v2.3.2
+   Compiling tauri-plugin-autostart v2.5.1
+   Compiling lumo-voice v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-voice)
+   Compiling lumo-ai v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-ai)
+   Compiling lumo-recorder v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-recorder)
+   Compiling lumo-agent v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/crates/lumo-agent)
+   Compiling lumorpa-desktop v0.1.0 (/Users/palmer/IdeaProjects/projectSync/AI/project/LumoRPA/apps/desktop/src-tauri)
+    Finished `dev` profile [unoptimized] target(s) in 1m 01s

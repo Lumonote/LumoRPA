@@ -1,0 +1,5 @@
+{
+  "cache": "/private/tmp/lumorpa-supply-chain-20261204-ifupzbc0",
+  "config": "/private/tmp/lumorpa-supply-chain-20261204-ifupzbc0/deny.toml",
+  "note": "Identical repository rules, with only RustSec advisory cache moved to task temporary directory."
+}

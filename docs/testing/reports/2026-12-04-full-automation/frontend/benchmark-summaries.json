@@ -1,0 +1,10 @@
+{
+  "name": "benchmark-summaries",
+  "command": [
+    "node",
+    "--expose-gc",
+    "benchmarks/run-summaries.mjs"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 7.249
+}

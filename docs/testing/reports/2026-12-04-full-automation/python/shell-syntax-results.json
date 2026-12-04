@@ -1,0 +1,50 @@
+[
+  {
+    "command": [
+      "bash",
+      "-n",
+      "scripts/build-desktop.sh"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-n",
+      "scripts/check-runner-labels.sh"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-n",
+      "scripts/macos-release-signing.sh"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-n",
+      "scripts/package-ci-release.sh"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-n",
+      "scripts/package-cli.sh"
+    ],
+    "exitCode": 0
+  },
+  {
+    "command": [
+      "bash",
+      "-n",
+      "scripts/package-release.sh"
+    ],
+    "exitCode": 0
+  }
+]
